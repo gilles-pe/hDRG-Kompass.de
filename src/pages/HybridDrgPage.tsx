@@ -12,7 +12,18 @@ function HybridDrgPage() {
     <div className="page">
       <section className="section">
         <div className="container narrow">
-          <h1>Hybrid-DRG: gleiche Vergütung für gleiche Leistung</h1>
+          <h1>Hybrid-DRG: gleiche Vergütung für gleiche Leistung, bis Ende 2027</h1>
+          <aside className="status-notice" aria-label="Aktuelle Änderung">
+            <p className="status-notice__title">Die Hybrid-DRG läuft aus</p>
+            <p>
+              2027 gibt es für jede der 90 Hybrid-DRGs eine eigene, niedrigere Pauschale für Fälle
+              ohne Übernachtung. Zum 1. Januar 2028 entfällt die Hybrid-DRG ganz, danach rechnen
+              Praxen wieder über EBM und AOP-Katalog ab.
+            </p>
+            <Link className="text-link" to="/hybrid-drg-2027">
+              Was 2027 gilt und was danach kommt
+            </Link>
+          </aside>
           <h2>Der Grundgedanke</h2>
           <p>
             Schluss mit der finanziellen Unterscheidung zwischen Klinik und Praxis: Hybrid-DRGs (hDRG)
@@ -91,17 +102,9 @@ function HybridDrgPage() {
           <h2>Aktueller Stand</h2>
           <p>
             Das System ist seit dem 1. Januar 2024 aktiv. Der Bewertungsausschuss passt die Regeln
-            dynamisch an: Für das Jahr 2027 umfasst die Vergütungsvereinbarung 90 Hybrid-DRGs mit unverändert 904 OPS-Kodes. Für
-            jede Hybrid-DRG gibt es zusätzlich eine eigene, niedrigere Fallpauschale für Fälle ohne
+            dynamisch an: Für das Jahr 2027 umfasst die Vergütungsvereinbarung 90 Hybrid-DRGs mit
+            unverändert 904 OPS-Kodes. Für jede Hybrid-DRG gibt es zusätzlich eine eigene, niedrigere Fallpauschale für Fälle ohne
             Übernachtung, also mit Aufnahme und Entlassung am selben Kalendertag.
-          </p>
-          <p>
-            Das System läuft allerdings aus: Ab 2027 werden Eingriffe ohne Übernachtung zu EBM-Preisen
-            vergütet, zum 1. Januar 2028 entfällt die Hybrid-DRG ganz.{' '}
-            <Link className="text-link" to="/hybrid-drg-2027">
-              Was 2027 gilt und was danach kommt
-            </Link>
-            .
           </p>
           <p>
             Weitere Details zur Abrechnung, Vergütung und zum Leistungskatalog finden Sie hier:{' '}

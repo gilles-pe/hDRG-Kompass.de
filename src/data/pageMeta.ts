@@ -14,7 +14,7 @@ const PAGE_META: Record<string, PageMeta> = {
   '/hybrid-drg': {
     title: `Hybrid-DRG erklärt | ${SITE_NAME}`,
     description:
-      'Wie die Hybrid-DRG nach § 115f SGB V funktioniert: gleiche Pauschale in Klinik und Praxis, Sachkosten inklusive, Katalog und aktueller Stand.',
+      'Wie die Hybrid-DRG nach § 115f SGB V funktioniert, was 2027 gilt und warum sie zum 1. Januar 2028 entfällt.',
   },
   '/hybrid-drg-2027': {
     title: `Hybrid-DRG 2027 und 2028: Was sich für Praxen ändert | ${SITE_NAME}`,
