@@ -334,12 +334,17 @@ function PartnerAccessPage() {
         new Chart(catalogRef.current, {
           type: 'bar',
           data: {
-            labels: ['2024', '2025', '2026'],
+            labels: ['2024', '2025', '2026', '2027'],
             datasets: [
               {
-                label: 'Hybrid-DRG-Codes',
-                data: [12, 34, 103],
-                backgroundColor: ['rgba(148, 163, 184, 0.7)', 'rgba(34, 184, 176, 0.75)', 'rgba(14, 42, 87, 0.9)'],
+                label: 'Hybrid-DRGs',
+                data: [12, 22, 69, 90],
+                backgroundColor: [
+                  'rgba(148, 163, 184, 0.7)',
+                  'rgba(148, 163, 184, 0.7)',
+                  'rgba(34, 184, 176, 0.75)',
+                  'rgba(14, 42, 87, 0.9)',
+                ],
                 borderRadius: 6,
               },
             ],
@@ -430,16 +435,16 @@ function PartnerAccessPage() {
             <div className="partner-card partner-card--info">
               <h3>Katalog-Dynamik</h3>
               <p>
-                12 Codes in 2024, 34 in 2025 und ein Sprung auf 103 in 2026 markieren den Beginn
-                einer langfristigen Umverteilung. Schwerpunkte liegen in Kardiologie, Orthopädie,
-                Urologie, Gynäkologie und Chirurgie.
+                12 Hybrid-DRGs in 2024, 22 in 2025, 69 in 2026 und 90 in 2027. Zum 1. Januar 2028
+                entfällt die Hybrid-DRG. Schwerpunkte liegen in Kardiologie, Orthopädie, Urologie,
+                Gynäkologie und Chirurgie.
               </p>
               <div className="partner-chart partner-chart--small">
                 <canvas ref={catalogRef} />
               </div>
               <div className="partner-metric partner-metric--stacked">
-                <span>103</span>
-                <small>Hybrid-DRG-Positionen (2026)</small>
+                <span>90</span>
+                <small>Hybrid-DRGs (2027)</small>
               </div>
             </div>
             <div className="partner-card">

@@ -78,40 +78,21 @@ function CustomerAccessPage() {
         drgChartInstance.current = new Chart(drgCanvas, {
           type: 'bar',
           data: {
-            labels: ['2024', '2025', '2026', '2027', '2028', '2029'],
+            // Quellen: Ärzteblatt 20.12.2024 (22 Hybrid-DRGs 2025, davon 10 neu), KBV 13.11.2025
+            // (69 Hybrid-DRGs 2026), Hybrid-DRG-Vergütungsvereinbarung 2027 (90 Hybrid-DRGs).
+            // § 115f SGB V entfällt zum 1. Januar 2028.
+            labels: ['2024', '2025', '2026', '2027', '2028: entfällt'],
             datasets: [
               {
-                label: 'Hybrid-DRG Codes',
-                data: [12, 34, 69, null, null, null],
+                label: 'Hybrid-DRGs',
+                data: [12, 22, 69, 90, null],
                 backgroundColor: [
                   'rgba(148, 163, 184, 0.8)',
-                  'rgba(99, 102, 241, 0.25)',
+                  'rgba(148, 163, 184, 0.8)',
+                  'rgba(148, 163, 184, 0.8)',
                   'rgba(14, 42, 87, 0.9)',
                   'rgba(0, 0, 0, 0)',
-                  'rgba(0, 0, 0, 0)',
-                  'rgba(0, 0, 0, 0)',
                 ],
-                borderRadius: 6,
-                barThickness: 26,
-              },
-              {
-                label: 'Trend bis 2028 (offen)',
-                data: [null, null, null, 520, 900, null],
-                clip: false,
-                backgroundColor: 'rgba(14, 42, 87, 0.08)',
-                borderColor: 'rgba(14, 42, 87, 0.45)',
-                borderWidth: 1.6,
-                borderSkipped: 'top',
-                borderRadius: 6,
-                barThickness: 26,
-              },
-              {
-                label: 'Trend 2029 (abgeschnitten)',
-                data: [null, null, null, null, null, 1600],
-                backgroundColor: 'rgba(14, 42, 87, 0.05)',
-                borderColor: 'rgba(14, 42, 87, 0.28)',
-                borderWidth: 1.6,
-                borderSkipped: 'top',
                 borderRadius: 6,
                 barThickness: 26,
               },
@@ -124,22 +105,14 @@ function CustomerAccessPage() {
               legend: { display: false },
               tooltip: {
                 callbacks: {
-                  label: (context) => {
-                    if (
-                      context.dataset.label === 'Trend bis 2028 (offen)' ||
-                      context.dataset.label === 'Trend 2029 (abgeschnitten)'
-                    ) {
-                      return `Trend bis 2029: ${context.parsed.y} (offen)`
-                    }
-                    return `Codes: ${context.parsed.y}`
-                  },
+                  label: (context) => `Hybrid-DRGs: ${context.parsed.y}`,
                 },
               },
             },
             scales: {
               y: {
                 beginAtZero: true,
-                max: 180,
+                max: 100,
                 ticks: { stepSize: 20 },
                 grid: { color: 'rgba(226, 232, 240, 0.6)' },
               },
@@ -277,8 +250,8 @@ function CustomerAccessPage() {
               <small>zusätzliche ambulante Eingriffe bis 2030</small>
             </div>
             <div className="customer-access-hero-stat">
-              <strong>69 Hybrid-DRGs</strong>
-              <small>mit 904 OPS-Kodes im Katalog 2026</small>
+              <strong>90 Hybrid-DRGs</strong>
+              <small>mit 904 OPS-Kodes im Katalog 2027</small>
             </div>
             <div className="customer-access-hero-stat">
               <strong>10.000-20.000 Euro</strong>
@@ -314,10 +287,10 @@ function CustomerAccessPage() {
             <div className="partner-card">
               <h2>Die Dynamik der Hybrid-DRG für Praxen</h2>
               <p>
-                Was als Pilotprojekt begann, entwickelt sich rasant: Von 12 Codes im Jahr 2024 über
-                34 in 2025 auf 69 Hybrid-DRGs ab 2026. Dieser Zuwachs in Clustern wie Kardiologie,
-                Orthopädie und Urologie markiert erst den Anfang einer umfassenden strukturellen
-                Umverteilung des operativen Volumens bis 2030.
+                Der Katalog ist schnell gewachsen: von 12 Hybrid-DRGs im Jahr 2024 über 22 in 2025
+                und 69 in 2026 auf 90 im Jahr 2027. Zum 1. Januar 2028 entfällt die Hybrid-DRG.
+                Ambulante Eingriffe bleiben, abgerechnet wird dann wieder über EBM und
+                AOP-Katalog.
               </p>
               <div className="partner-feature-grid customer-mini-metrics">
                 <div className="partner-card customer-stat-card">
@@ -328,17 +301,21 @@ function CustomerAccessPage() {
                 </div>
                 <div className="partner-card customer-stat-card">
                   <div className="partner-metric">
-                    <span>69</span>
-                    <small>Hybrid-DRGs in 2026</small>
+                    <span>90</span>
+                    <small>Hybrid-DRGs in 2027</small>
                   </div>
                 </div>
               </div>
             </div>
             <div className="partner-card customer-chart-card">
-              <h3>Explosion der Abrechnungscodes</h3>
+              <h3>Hybrid-DRGs pro Jahr</h3>
               <div className="partner-chart customer-drg-chart">
-                <canvas ref={drgChartRef} height={260} />
-                <div className="customer-drg-fade" />
+                <canvas
+                  ref={drgChartRef}
+                  height={260}
+                  role="img"
+                  aria-label="Hybrid-DRGs pro Jahr: 2024 12, 2025 22, 2026 69, 2027 90. Ab 2028 entfällt die Hybrid-DRG."
+                />
               </div>
             </div>
           </div>
