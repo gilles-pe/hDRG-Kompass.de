@@ -12,7 +12,7 @@ function HybridDrgPage() {
     <div className="page">
       <section className="section">
         <div className="container narrow">
-          <h1>Hybrid-DRG: gleiche Vergütung für gleiche Leistung</h1>
+          <h1>Hybrid-DRG: gleiche Vergütung für gleiche Leistung, bis Ende 2027</h1>
           <p>
             Für ausgewählte Eingriffe zahlen die Krankenkassen seit Januar 2024 dieselbe Pauschale,
             egal ob der Patient in der Praxis oder in der Klinik operiert wird. So steht es in § 115f
