@@ -48,7 +48,12 @@ const PAGE_META: Record<string, PageMeta> = {
   },
 }
 
-const FALLBACK_META: PageMeta = {
+// Routes without their own entry (for example new pages) fall back to the home page text.
+const FALLBACK_META: PageMeta = PAGE_META['/']
+
+export const NOT_FOUND_ROBOTS_ID = 'not-found-robots'
+
+export const NOT_FOUND_META: PageMeta = {
   title: `Seite nicht gefunden | ${SITE_NAME}`,
   description: 'Diese Seite gibt es auf hDRG-Kompass.de nicht.',
 }
@@ -56,9 +61,4 @@ const FALLBACK_META: PageMeta = {
 export function getPageMeta(pathname: string): PageMeta {
   const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
   return PAGE_META[normalized] ?? FALLBACK_META
-}
-
-export function hasPageMeta(pathname: string) {
-  const normalized = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname
-  return normalized in PAGE_META
 }

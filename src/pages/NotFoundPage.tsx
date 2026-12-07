@@ -1,6 +1,18 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
+import { NOT_FOUND_META, NOT_FOUND_ROBOTS_ID } from '../data/pageMeta'
 
 function NotFoundPage() {
+  useEffect(() => {
+    document.title = NOT_FOUND_META.title
+    const robots = document.createElement('meta')
+    robots.id = NOT_FOUND_ROBOTS_ID
+    robots.name = 'robots'
+    robots.content = 'noindex'
+    document.head.appendChild(robots)
+    return () => robots.remove()
+  }, [])
+
   return (
     <div className="page">
       <section className="section">
