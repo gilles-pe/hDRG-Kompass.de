@@ -28,7 +28,6 @@ const MAX_LENGTHS = {
 
 const SOURCE_LABELS: Record<string, string> = {
   footer: 'Footer CTA',
-  'partner-cta': 'Partner Access CTA',
   'customer-hero': 'Customer Access Hero CTA',
   'customer-cta': 'Customer Access CTA',
 }
