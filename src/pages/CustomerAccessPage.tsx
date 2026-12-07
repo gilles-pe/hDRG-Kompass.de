@@ -54,8 +54,8 @@ function CustomerAccessPage() {
     [profitPerc]
   )
 
-  const heroImageUrl = `${import.meta.env.BASE_URL}DoctorTablet.jpg`
-  const docEaseTeaserUrl = `${import.meta.env.BASE_URL}DocEaseTeaser.jpg`
+  const heroImageUrl = `${import.meta.env.BASE_URL}DoctorTablet.webp`
+  const docEaseTeaserUrl = `${import.meta.env.BASE_URL}DocEaseTeaser.webp`
 
   useEffect(() => {
     const drgCanvas = drgChartRef.current
@@ -81,7 +81,7 @@ function CustomerAccessPage() {
             datasets: [
               {
                 label: 'Hybrid-DRG Codes',
-                data: [12, 34, 103, null, null, null],
+                data: [12, 34, 69, null, null, null],
                 backgroundColor: [
                   'rgba(148, 163, 184, 0.8)',
                   'rgba(99, 102, 241, 0.25)',
@@ -245,7 +245,7 @@ function CustomerAccessPage() {
         <div className="partner-hero-overlay" />
         <AiImageBadge />
         <div className="container partner-hero-content">
-          <span className="eyebrow">Support für Praxen und MVZ</span>
+          <span className="eyebrow">Angebot der Sanoom GmbH, Betreiber von hDRG-Kompass.de</span>
           <h1>
             Mehr OP-Kapazität.
             <br />
@@ -276,8 +276,8 @@ function CustomerAccessPage() {
               <small>zusätzliche ambulante Eingriffe bis 2030</small>
             </div>
             <div className="customer-access-hero-stat">
-              <strong>103 Codes</strong>
-              <small>Hybrid-DRG Positionen bereits in 2026</small>
+              <strong>69 Hybrid-DRGs</strong>
+              <small>mit 904 OPS-Kodes im Katalog 2026</small>
             </div>
             <div className="customer-access-hero-stat">
               <strong>10.000-20.000 Euro</strong>
@@ -314,7 +314,7 @@ function CustomerAccessPage() {
               <h2>Die Dynamik der Hybrid-DRG für Praxen</h2>
               <p>
                 Was als Pilotprojekt begann, entwickelt sich rasant: Von 12 Codes im Jahr 2024 über
-                34 in 2025 auf 103 Codes ab 2026. Dieser Zuwachs in Clustern wie Kardiologie,
+                34 in 2025 auf 69 Hybrid-DRGs ab 2026. Dieser Zuwachs in Clustern wie Kardiologie,
                 Orthopädie und Urologie markiert erst den Anfang einer umfassenden strukturellen
                 Umverteilung des operativen Volumens bis 2030.
               </p>
@@ -327,8 +327,8 @@ function CustomerAccessPage() {
                 </div>
                 <div className="partner-card customer-stat-card">
                   <div className="partner-metric">
-                    <span>103</span>
-                    <small>Hybrid-DRG Codes in 2026</small>
+                    <span>69</span>
+                    <small>Hybrid-DRGs in 2026</small>
                   </div>
                 </div>
               </div>
@@ -542,12 +542,14 @@ function CustomerAccessPage() {
                 <img
                   src={docEaseTeaserUrl}
                   alt="DocEase Teaser"
+                  loading="lazy"
+                  decoding="async"
                   style={{ width: '100%', display: 'block' }}
                 />
                 <AiImageBadge />
               </div>
               <ul className="customer-docease-list">
-                <li>gehärteter Chatassistent, DSVGO konform</li>
+                <li>gehärteter Chatassistent, DSGVO-konform</li>
                 <li>Digitales Nachschlagewerk mit Ihren Praxis-SOPs</li>
                 <li>Digitaler Coach für Ihr Team</li>
                 <li>Trainingstool für Ihre Praxis / MVZ</li>

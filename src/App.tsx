@@ -14,6 +14,7 @@ const PartnerAccessPage = lazy(() => import('./pages/PartnerAccessPage'))
 const CustomerAccessPage = lazy(() => import('./pages/CustomerAccessPage'))
 const ImpressumPage = lazy(() => import('./pages/ImpressumPage'))
 const DatenschutzPage = lazy(() => import('./pages/DatenschutzPage'))
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 
 function RouteFallback() {
   return (
@@ -46,7 +47,7 @@ const router = createBrowserRouter([
       { path: 'customer-access', element: withSuspense(<CustomerAccessPage />) },
       { path: 'impressum', element: withSuspense(<ImpressumPage />) },
       { path: 'datenschutz', element: withSuspense(<DatenschutzPage />) },
-      { path: '*', element: withSuspense(<HomePage />) },
+      { path: '*', element: withSuspense(<NotFoundPage />) },
     ],
   },
 ])

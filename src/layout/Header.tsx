@@ -12,7 +12,6 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Start', end: true },
   { to: '/hybrid-drg', label: 'Hybrid-DRG', end: true },
   { to: '/hybrid-drg-2027', label: 'Ausblick 2027' },
-  { to: '/customer-access', label: 'Praxis Organisation' },
   { to: '/kontakt', label: 'Kontakt' },
 ]
 
