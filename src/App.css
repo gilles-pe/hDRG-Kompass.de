@@ -3025,20 +3025,3 @@
   display: inline-block;
   padding: 0.25rem 0;
 }
-
-.status-notice {
-  margin: 1rem 0 2rem;
-  padding: 1rem 1.2rem;
-  background: var(--ice);
-  border-left: 4px solid var(--primary);
-  border-radius: var(--radius-sm);
-}
-
-.status-notice p {
-  margin: 0 0 0.5rem;
-}
-
-.status-notice__title {
-  font-weight: 600;
-  color: var(--primary);
-}
