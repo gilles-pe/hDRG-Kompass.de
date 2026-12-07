@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { getBaseUrl } from '../utils/baseUrl'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import AiImageBadge from '../components/AiImageBadge'
@@ -91,6 +92,14 @@ function HybridDrgPage() {
             Das System ist seit dem 1. Januar 2024 aktiv. Der Bewertungsausschuss passt die Regeln
             dynamisch an: Für das Jahr 2026 wurde der Katalog bereits erweitert und umfasst nun 69
             Hybrid-DRGs mit insgesamt 904 OPS-Kodes.
+          </p>
+          <p>
+            Das System läuft allerdings aus: Ab 2027 werden Eingriffe ohne Übernachtung zu EBM-Preisen
+            vergütet, zum 1. Januar 2028 entfällt die Hybrid-DRG ganz.{' '}
+            <Link className="text-link" to="/hybrid-drg-2027">
+              Was 2027 gilt und was danach kommt
+            </Link>
+            .
           </p>
           <p>
             Weitere Details zur Abrechnung, Vergütung und zum Leistungskatalog finden Sie hier:{' '}

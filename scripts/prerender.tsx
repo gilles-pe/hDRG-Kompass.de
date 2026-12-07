@@ -8,6 +8,7 @@ import Layout from '../src/layout/Layout'
 import DatenschutzPage from '../src/pages/DatenschutzPage'
 import HomePage from '../src/pages/HomePage'
 import HybridDrgPage from '../src/pages/HybridDrgPage'
+import HybridDrgWandelPage from '../src/pages/HybridDrgWandelPage'
 import ImpressumPage from '../src/pages/ImpressumPage'
 import KontaktPage from '../src/pages/KontaktPage'
 import PraxisPage from '../src/pages/PraxisPage'
@@ -15,7 +16,7 @@ import PraxisPage from '../src/pages/PraxisPage'
 const DIST_DIR = path.resolve('dist')
 const INDEX_PATH = path.join(DIST_DIR, 'index.html')
 
-const PRE_RENDER_PATHS = ['/', '/hybrid-drg', '/praxis', '/kontakt', '/impressum', '/datenschutz']
+const PRE_RENDER_PATHS = ['/', '/hybrid-drg', '/hybrid-drg-2027', '/praxis', '/kontakt', '/impressum', '/datenschutz']
 
 // eslint-disable-next-line react-refresh/only-export-components
 function AppForRoute() {
@@ -24,6 +25,7 @@ function AppForRoute() {
       <Route path="/" element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="hybrid-drg" element={<HybridDrgPage />} />
+        <Route path="hybrid-drg-2027" element={<HybridDrgWandelPage />} />
         <Route path="praxis" element={<PraxisPage />} />
         <Route path="kontakt" element={<KontaktPage />} />
         <Route path="impressum" element={<ImpressumPage />} />

@@ -6,6 +6,7 @@ import './App.css'
 
 const HomePage = lazy(() => import('./pages/HomePage'))
 const HybridDrgPage = lazy(() => import('./pages/HybridDrgPage'))
+const HybridDrgWandelPage = lazy(() => import('./pages/HybridDrgWandelPage'))
 const PraxisPage = lazy(() => import('./pages/PraxisPage'))
 const FachbereichePage = lazy(() => import('./pages/FachbereichePage'))
 const KontaktPage = lazy(() => import('./pages/KontaktPage'))
@@ -37,6 +38,7 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: withSuspense(<HomePage />) },
       { path: 'hybrid-drg', element: withSuspense(<HybridDrgPage />) },
+      { path: 'hybrid-drg-2027', element: withSuspense(<HybridDrgWandelPage />) },
       { path: 'praxis', element: withSuspense(<PraxisPage />) },
       { path: 'fachbereiche', element: withSuspense(<FachbereichePage />) },
       { path: 'kontakt', element: withSuspense(<KontaktPage />) },
