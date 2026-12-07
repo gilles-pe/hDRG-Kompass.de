@@ -12,6 +12,7 @@ import {
 } from 'chart.js'
 import { Link } from 'react-router-dom'
 import AiImageBadge from '../components/AiImageBadge'
+import { SANOOM_URL } from '../utils/sanoom'
 
 Chart.register(
   ArcElement,
@@ -418,6 +419,11 @@ function CustomerAccessPage() {
               laufenden Betrieb. Als One-Stop-Shop bieten wir alles in einer Plattform: von Praxis-
               und Sprechstundenbedarf bis zu OP-Materialien für die neuen hDRG. So wird aus
               Komplexität ein klarer, alltagstauglicher Ablauf.
+            </p>
+            <p>
+              <a className="text-link" href={SANOOM_URL} target="_blank" rel="noopener">
+                Sortiment und Pilotprogramm auf sanoom.de
+              </a>
             </p>
           </div>
           <div className="partner-feature-grid customer-solution-grid">
