@@ -935,7 +935,7 @@ export const hybridDrgProcedures: HybridDrgProcedure[] = [
     "category": "Urologie",
     "year": 2027,
     "description": "Transurethrale Eingriffe außer Prostataresektion und komplexe Ureterorenoskopien oder bestimmte Eingriffe an den Harnorganen, ohne äußerst schwere CC oder Alter > 15 Jahre oder Alter < 90 Jahre",
-    "restrictions": "Alter 16–89 Jahre, ohne äußerst schwere CC",
+    "restrictions": "Alter 16 bis 89 Jahre, ohne äußerst schwere CC",
     "base_price": 1771.03,
     "same_day_id": "L202",
     "same_day_price": 959.54,

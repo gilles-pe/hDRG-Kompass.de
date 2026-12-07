@@ -89,7 +89,7 @@ function HybridDrgPage() {
           <h2>Aktueller Stand</h2>
           <p>
             Das System ist seit dem 1. Januar 2024 aktiv. Der Bewertungsausschuss passt die Regeln
-            dynamisch an: Für das Jahr 2027 umfasst die Vergütungsvereinbarung 90 Hybrid-DRGs. Für
+            dynamisch an: Für das Jahr 2027 umfasst die Vergütungsvereinbarung 90 Hybrid-DRGs mit unverändert 904 OPS-Kodes. Für
             jede Hybrid-DRG gibt es zusätzlich eine eigene, niedrigere Fallpauschale für Fälle ohne
             Übernachtung, also mit Aufnahme und Entlassung am selben Kalendertag.
           </p>
