@@ -2,12 +2,12 @@
  * Validates src/data/hybridDrgProcedures.ts against the catalog year the site claims.
  *
  * Catalog year Y = the year in the FachbereichePage disclaimer
- * ("Fallpauschalenverordnung YYYY"). Rules:
- *  - the calculator's "Basis-Erlös (Stand YYYY)" text names the same year Y
+ * ("Fallpauschalenverordnung YYYY" or "Hybrid-DRG-Vergütungsvereinbarung YYYY"). Rules:
+ *  - the calculator's "Basis-Erlös (Stand YYYY…)" text names the same year Y
  *  - every entry's year is Y or Y-1 (Y-1 is allowed as comparison only)
  *  - every procedure id has an entry for Y
  *  - (year, id) pairs are unique
- *  - required fields are present and well-formed
+ *  - required fields are present and well-formed (incl. same_day_id, same_day_price, base_drg)
  *
  * Run with: npm run check:data
  */
@@ -30,12 +30,12 @@ function readYear(file: string, pattern: RegExp, label: string): number | null {
 
 const catalogYear = readYear(
   'src/pages/FachbereichePage.tsx',
-  /Fallpauschalenverordnung\s+(\d{4})/,
+  /(?:Fallpauschalenverordnung|Hybrid-DRG-Vergütungsvereinbarung)\s+(\d{4})/,
   'FPV year in disclaimer',
 )
 const calculatorYear = readYear(
   'src/components/HybridDrgCalculator.tsx',
-  /Basis-Erlös \(Stand (\d{4})\)/,
+  /Basis-Erlös \(Stand (\d{4})\b/,
   '"Basis-Erlös (Stand YYYY)" text',
 )
 
@@ -46,6 +46,15 @@ if (catalogYear !== null && calculatorYear !== null && catalogYear !== calculato
 }
 
 const ID_PATTERN = /^[A-Z]\d{2}[A-Z]$/
+const SAME_DAY_ID_PATTERN = /^[A-Z]\d{3}$/
+
+function checkPrice(where: string, field: string, value: unknown) {
+  if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) {
+    errors.push(`${where}: ${field} must be a positive number`)
+  } else if (Math.round(value * 100) / 100 !== value) {
+    errors.push(`${where}: ${field} ${value} has more than 2 decimals`)
+  }
+}
 const DISCLAIMER_KEYS = new Set(['standard'])
 const TEXT_FIELDS = ['title', 'category', 'description', 'restrictions'] as const
 
@@ -69,10 +78,16 @@ hybridDrgProcedures.forEach((p, index) => {
   } else if (catalogYear !== null && p.year !== catalogYear && p.year !== catalogYear - 1) {
     errors.push(`${where}: year ${p.year} is outside the catalog window ${catalogYear - 1}–${catalogYear}`)
   }
-  if (typeof p.base_price !== 'number' || !Number.isFinite(p.base_price) || p.base_price <= 0) {
-    errors.push(`${where}: base_price must be a positive number`)
-  } else if (Math.round(p.base_price * 100) / 100 !== p.base_price) {
-    errors.push(`${where}: base_price ${p.base_price} has more than 2 decimals`)
+  checkPrice(where, 'base_price', p.base_price)
+  // Fields added with the 2027 Vergütungsvereinbarung (Anlage 2b); read loosely so the
+  // check also compiles against older data files.
+  const row = p as unknown as Record<string, unknown>
+  checkPrice(where, 'same_day_price', row.same_day_price)
+  if (typeof row.same_day_id !== 'string' || !SAME_DAY_ID_PATTERN.test(row.same_day_id)) {
+    errors.push(`${where}: same_day_id "${row.same_day_id}" does not look like e.g. I207`)
+  }
+  if (typeof row.base_drg !== 'string' || !ID_PATTERN.test(row.base_drg)) {
+    errors.push(`${where}: base_drg "${row.base_drg}" does not look like a DRG code (e.g. I20F)`)
   }
   if (!DISCLAIMER_KEYS.has(p.disclaimer_key)) {
     errors.push(`${where}: unknown disclaimer_key "${p.disclaimer_key}"`)
