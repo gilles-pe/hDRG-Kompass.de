@@ -54,6 +54,7 @@ jobs:
               <priority>1.0</priority>
             </url>
             <url><loc>https://www.hdrg-kompass.de/hybrid-drg/</loc></url>
+            <url><loc>https://www.hdrg-kompass.de/hybrid-drg-2027/</loc></url>
             <url><loc>https://www.hdrg-kompass.de/praxis/</loc></url>
             <url><loc>https://www.hdrg-kompass.de/kontakt/</loc></url>
             <url><loc>https://www.hdrg-kompass.de/impressum/</loc></url>

@@ -27,6 +27,16 @@ Chart.register(
 
 const FIX_COST_PERCENT = 40
 
+const availabilityChecks = [
+  'OP-Sets je Eingriff festlegen: welche Artikel in welchen Größen, wer packt und wer kontrolliert.',
+  'Für kritische Artikel wie Implantate in gängigen Größen, Einmalinstrumente und Nahtmaterial einen Mindestbestand mit fester Meldegrenze führen.',
+  'Für jeden kritischen Artikel einen zweiten Lieferanten oder ein freigegebenes Alternativprodukt bereithalten.',
+  'Das Material am Vortag gegen den OP-Plan prüfen, nicht am OP-Morgen.',
+  'Aufbereitungszeiten für Sterilgut und Leihinstrumente in die OP-Planung einrechnen.',
+  'Den Verbrauch je Eingriff dokumentieren. Nur so lässt sich der Materialpreis je Fall mit der Pauschale vergleichen.',
+  'Verschiebungen und verlängerte Eingriffe wegen fehlenden Materials zählen. Wer sie nicht zählt, unterschätzt ihre Kosten.',
+]
+
 function CustomerAccessPage() {
   const drgChartRef = useRef<HTMLCanvasElement | null>(null)
   const marginChartRef = useRef<HTMLCanvasElement | null>(null)
@@ -406,6 +416,26 @@ function CustomerAccessPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section partner-section" id="verfuegbarkeit">
+        <div className="container">
+          <div className="partner-section-header">
+            <h2>Wenn das Set fehlt</h2>
+            <p>
+              Ab 2027 stecken die Sachkosten in einer kleineren Pauschale. Ein fehlender Artikel
+              kostet dann doppelt: Der Eingriff wird verschoben oder dauert länger, und der Saal ist
+              trotzdem belegt. Diese Punkte entscheiden, ob am OP-Tag alles da ist.
+            </p>
+          </div>
+          <div className="partner-card">
+            <ul className="list">
+              {availabilityChecks.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
