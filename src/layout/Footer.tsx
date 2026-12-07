@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { SANOOM_URL } from '../utils/sanoom'
 
 function Footer() {
   return (
@@ -7,6 +8,12 @@ function Footer() {
         <div>
           <div className="footer-brand">hDRG-Kompass.de</div>
           <p className="footer-note">Neutrale Informationsplattform zu Hybrid-DRG für Praxen.</p>
+          <p className="footer-note">
+            Betrieben von der Sanoom GmbH:{' '}
+            <a href={SANOOM_URL} target="_blank" rel="noopener">
+              sanoom.de
+            </a>
+          </p>
           <div className="footer-cta">
             <p className="footer-cta-title">Es kann so einfach sein</p>
             <Link className="button primary" to="/kontakt?focus=form&source=footer">
