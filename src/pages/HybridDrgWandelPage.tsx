@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useScrollReveal } from '../hooks/useScrollReveal'
+import { hybridDrg2027Codes } from '../data/hybridDrg2027Codes'
+import { formatCurrency } from '../utils/formatters'
 
 type Milestone = {
   date: string
@@ -90,6 +92,17 @@ const sources = [
   },
 ]
 
+const codesByArea = hybridDrg2027Codes.reduce<Map<string, typeof hybridDrg2027Codes>>((groups, code) => {
+  const group = groups.get(code.leistungsbereich) ?? []
+  group.push(code)
+  groups.set(code.leistungsbereich, group)
+  return groups
+}, new Map())
+
+function shareWithoutNight(withNight: number, withoutNight: number) {
+  return `${Math.round((withoutNight / withNight) * 100)} %`
+}
+
 function HybridDrgWandelPage() {
   useScrollReveal()
 
@@ -130,15 +143,18 @@ function HybridDrgWandelPage() {
             <div className="card" data-reveal>
               <h3>Ohne Übernachtung</h3>
               <p>
-                Aufnahme und Entlassung am selben Kalendertag. Abgerechnet wird eine eigene Hybrid-DRG
-                ohne Übernachtung, erkennbar an einem neuen Kürzel (etwa G242 statt G24N). Berechnet
+                Maßgeblich ist der Kalender, nicht die Uhrzeit: Wer am selben Kalendertag aufgenommen
+                und entlassen wird, ist ein Fall ohne Übernachtung. Abgerechnet wird dann eine eigene
+                Hybrid-DRG ohne Übernachtung, erkennbar an einem neuen vierstelligen Kürzel (etwa G242
+                statt G24N). Berechnet
                 ist sie mit einem Ambulantisierungsgrad von 100 Prozent, also auf Basis der
                 Fallwerte aus der Praxis statt einer Mischung aus Praxis und Klinik.
               </p>
               <p>
                 Was in der Pauschale steckt, ändert sich nicht: Sachkosten und Arzneimittel (außer
                 Sprechstundenbedarf), Anästhesie, Labor, Histologie, Bildgebung, Nachbeobachtung und
-                Abschlussbericht sind enthalten. Nur die Summe ist kleiner.
+                Abschlussbericht sind enthalten. Nur die Summe ist kleiner. Im Median liegt sie bei
+                69 Prozent des Betrags mit Übernachtung, in der Spanne von 37 bis 100 Prozent.
               </p>
             </div>
             <div className="card" data-reveal>
@@ -150,6 +166,11 @@ function HybridDrgWandelPage() {
               <p>
                 Für Praxen ist dieser Weg nur relevant, wenn sie Patienten über Nacht versorgen, etwa
                 über Belegbetten oder eine Kooperation mit einer Klinik.
+              </p>
+              <p>
+                Für beide Wege gilt: Bei Vertragsärzten zählt für die Zuordnung der Tag des Eingriffs.
+                Die Nachbehandlung in den 21 Tagen danach rechnen Praxen weiter nach EBM ab, auch
+                wenn eine andere Praxis sie übernimmt.
               </p>
             </div>
           </div>
@@ -168,6 +189,58 @@ function HybridDrgWandelPage() {
       </section>
 
       <section className="section">
+        <div className="container">
+          <div className="section-header">
+            <h2>Alle 90 Hybrid-DRGs 2027 mit und ohne Übernachtung</h2>
+            <p>
+              Jede Hybrid-DRG aus Anlage 2a hat in Anlage 2b ein Gegenstück für Fälle ohne
+              Übernachtung. Die Tabelle zeigt beide Beträge und wie viel davon ohne Übernachtung
+              bleibt.
+            </p>
+          </div>
+          {[...codesByArea.entries()].map(([area, codes]) => (
+            <details className="code-group" key={area}>
+              <summary>
+                {area} <span className="code-group-count">({codes.length})</span>
+              </summary>
+              <div className="code-table-wrap">
+                <table className="code-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Hybrid-DRG</th>
+                      <th scope="col">Kürzel ohne Übernachtung</th>
+                      <th scope="col">Mit Übernachtung</th>
+                      <th scope="col">Ohne Übernachtung</th>
+                      <th scope="col">Anteil</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {codes.map((code) => (
+                      <tr key={code.codeOhneUebernachtung}>
+                        <td>{code.drg}</td>
+                        <td>{code.codeOhneUebernachtung}</td>
+                        <td>{formatCurrency(code.pauschaleMitUebernachtung)}</td>
+                        <td>{formatCurrency(code.pauschaleOhneUebernachtung)}</td>
+                        <td>
+                          {shareWithoutNight(
+                            code.pauschaleMitUebernachtung,
+                            code.pauschaleOhneUebernachtung
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          ))}
+          <p className="global-disclaimer">
+            Quelle: Hybrid-DRG-Vergütungsvereinbarung 2027 vom 8. Dezember 2026, Anlage 2a und 2b.
+          </p>
+        </div>
+      </section>
+
+      <section className="section muted">
         <div className="container narrow">
           <h2>Ab 2028: Kurzzeitfallpauschalen statt Hybrid-DRG</h2>
           <p>
@@ -188,7 +261,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section muted">
+      <section className="section">
         <div className="container">
           <div className="section-header">
             <h2>Zeitplan</h2>
@@ -205,7 +278,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section muted">
         <div className="container grid-2" data-reveal-group>
           <div data-reveal>
             <h2>Was Praxen jetzt prüfen sollten</h2>
@@ -226,7 +299,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section muted">
+      <section className="section">
         <div className="container narrow">
           <h2>Quellen</h2>
           <ul className="list">
