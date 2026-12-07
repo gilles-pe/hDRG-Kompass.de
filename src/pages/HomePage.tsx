@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import AiImageBadge from '../components/AiImageBadge'
+import { GlassCard } from '../components/liquid-glass/glass-card'
 import { getBaseUrl } from '../utils/baseUrl'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -33,7 +34,7 @@ function HomePage() {
           <AiImageBadge />
           <div className="container hero-bleed-content">
             <div className="home-hero-layout">
-              <div className="hero-glass">
+              <GlassCard className="hero-glass" tint={0.86} blur={8}>
                 <div className="hero-kicker">
                   <img className="hero-logo" src={logoUrl} alt="hDRG-Kompass Logo" />
                   <p className="eyebrow">Leitfaden für Praxen und MVZ</p>
@@ -56,8 +57,15 @@ function HomePage() {
                     Hybrid-DRG erklärt
                   </Link>
                 </div>
-              </div>
-              <aside className="home-hero-panel" aria-label="Hybrid-DRG Kennzahlen">
+              </GlassCard>
+              <GlassCard
+                role="complementary"
+                className="home-hero-panel"
+                aria-label="Hybrid-DRG Kennzahlen"
+                tint={0.82}
+                blur={10}
+                optics={{ tintColor: '#0e2a57' }}
+              >
                 <p className="home-hero-panel-eyebrow">Ambulantes OP Zentrum</p>
                 <h2>Ihre Chancen im Überblick</h2>
                 <ul className="home-hero-panel-list">
@@ -74,7 +82,7 @@ function HomePage() {
                 <Link className="home-hero-panel-link" to="/fachbereiche">
                   Zu den Fachbereichen
                 </Link>
-              </aside>
+              </GlassCard>
             </div>
           </div>
         </div>

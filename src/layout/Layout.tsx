@@ -4,6 +4,7 @@ import { getPageMeta, NOT_FOUND_ROBOTS_ID } from '../data/pageMeta'
 import Header from './Header'
 import Footer from './Footer'
 import AnnouncementBanner from '../components/AnnouncementBanner'
+import { SiteToaster } from '../components/glass/LazyGlass'
 
 function Layout() {
   const { pathname } = useLocation()
@@ -24,6 +25,7 @@ function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <SiteToaster />
     </div>
   )
 }

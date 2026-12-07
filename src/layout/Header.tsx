@@ -1,17 +1,20 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { getBaseUrl } from '../utils/baseUrl'
+import { NavBadge } from '../components/glass/LazyGlass'
 
 type NavItem = {
   to: string
   label: string
   end?: boolean
+  /** One short word, shown as a Liquid Glass badge next to the label. */
+  badge?: string
 }
 
 const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Start', end: true },
   { to: '/hybrid-drg', label: 'Hybrid-DRG', end: true },
-  { to: '/hybrid-drg-2027', label: 'Ausblick 2027' },
+  { to: '/hybrid-drg-2027', label: 'Ausblick 2027', badge: 'Neu' },
   { to: '/kontakt', label: 'Kontakt' },
 ]
 
@@ -73,8 +76,14 @@ function Header() {
         </Link>
         <nav className="nav" aria-label="Hauptnavigation">
           {NAV_ITEMS.map((item) => (
-            <NavLink key={item.to} to={item.to} end={item.end}>
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.end}
+              className={item.badge ? 'nav-link-with-badge' : undefined}
+            >
               {item.label}
+              {item.badge ? <NavBadge>{item.badge}</NavBadge> : null}
             </NavLink>
           ))}
         </nav>
@@ -107,8 +116,17 @@ function Header() {
               Zu den Fachbereichen
             </NavLink>
             {NAV_ITEMS.map((item) => (
-              <NavLink key={`mobile-${item.to}`} to={item.to} end={item.end} onClick={closeMenu}>
+              <NavLink
+                key={`mobile-${item.to}`}
+                to={item.to}
+                end={item.end}
+                onClick={closeMenu}
+                className={item.badge ? 'nav-link-with-badge' : undefined}
+              >
                 {item.label}
+                {item.badge ? (
+                  <NavBadge>{item.badge}</NavBadge>
+                ) : null}
               </NavLink>
             ))}
           </nav>

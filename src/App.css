@@ -539,10 +539,7 @@
   max-width: 560px;
   padding: 1.8rem 2rem;
   border-radius: 24px;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  box-shadow: 0 30px 60px rgba(5, 14, 30, 0.25);
-  backdrop-filter: blur(14px);
+  /* Glass, tint and shadow come from GlassCard (Liquid Glass). */
 }
 
 .hero-logo {
@@ -667,10 +664,7 @@
   max-width: none;
   padding: 1.6rem 1.7rem;
   border-radius: 28px;
-  background: rgba(255, 255, 255, 0.34);
-  border: 1px solid rgba(255, 255, 255, 0.52);
-  box-shadow: 0 35px 70px rgba(5, 12, 27, 0.3);
-  animation: home-hero-rise 640ms ease-out both;
+  color: var(--text);
 }
 
 .home-page .hero-kicker {
@@ -743,10 +737,9 @@
   justify-self: end;
   padding: 1.05rem 1.1rem;
   border-radius: var(--radius-xl);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  background: linear-gradient(160deg, rgba(8, 22, 46, 0.8), rgba(14, 42, 87, 0.72));
-  box-shadow: 0 26px 55px rgba(5, 12, 27, 0.35);
-  backdrop-filter: blur(12px);
+  /* Glass comes from GlassCard (navy tint). This background is only the look
+     before the first frame and without WebGL2. */
+  background: rgba(8, 22, 46, 0.82);
   color: rgba(242, 252, 252, 0.96);
   animation: home-hero-rise 640ms ease-out 120ms both;
 }
@@ -3024,4 +3017,48 @@
 .card .text-link {
   display: inline-block;
   padding: 0.25rem 0;
+}
+
+/* Liquid Glass (vendored in src/components/liquid-glass) */
+.nav-link-with-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.hybrid-calc-stay {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 0.5rem;
+  justify-items: start;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.hybrid-calc-stay-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.nav-badge-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  background: #0f7f7a;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* The kit's unselected segment (neutral-500 on its grey track) is about 4:1. */
+.hybrid-calc-stay [role='radio']:not([aria-checked='true']) {
+  color: #525252;
+}
+
+.hybrid-calc-stay [role='radio']:not([aria-checked='true']):hover {
+  color: #171717;
 }

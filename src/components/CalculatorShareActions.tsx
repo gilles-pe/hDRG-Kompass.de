@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { GlassButtonGroup, GlassButtonGroupItem } from './liquid-glass/glass-button-group'
+import { toast } from '@ui-sdk/react/toast'
 import {
   buildMailtoUrl,
   copyShareTextToClipboard,
@@ -9,8 +10,6 @@ type MailPayload = {
   subject: string
   body: string
 }
-
-type StatusTone = 'success' | 'error' | 'info'
 
 type CalculatorShareActionsProps = {
   printTargetId: string
@@ -50,22 +49,14 @@ function openMailClient(mailtoUrl: string) {
 }
 
 function CalculatorShareActions({ printTargetId, buildMailPayload }: CalculatorShareActionsProps) {
-  const [status, setStatus] = useState<{ tone: StatusTone; message: string } | null>(null)
-
   const handlePrint = () => {
     const opened = printCalculatorElement(printTargetId)
     if (!opened) {
-      setStatus({
-        tone: 'error',
-        message: 'Druckansicht konnte nicht geöffnet werden. Bitte Seite neu laden.',
-      })
+      toast.error({ title: 'Druckansicht konnte nicht geöffnet werden. Bitte Seite neu laden.' })
       return
     }
 
-    setStatus({
-      tone: 'info',
-      message: 'Druckansicht wurde geöffnet.',
-    })
+    toast.info({ title: 'Druckansicht wurde geöffnet.' })
   }
 
   const handleMail = async () => {
@@ -75,41 +66,33 @@ function CalculatorShareActions({ printTargetId, buildMailPayload }: CalculatorS
     const mailtoUrl = buildMailtoUrl(payload.subject, payload.body)
     openMailClient(mailtoUrl)
 
-    setStatus({
-      tone: copied ? 'success' : 'info',
-      message: copied
-        ? 'E-Mail vorbereitet. Inhalt wurde zusätzlich in die Zwischenablage kopiert.'
-        : 'E-Mail vorbereitet. Falls kein Mailprogramm öffnet, bitte manuell kopieren.',
-    })
+    if (copied) {
+      toast.success({
+        title: 'E-Mail vorbereitet',
+        description: 'Der Inhalt liegt zusätzlich in der Zwischenablage.',
+      })
+    } else {
+      toast.info({
+        title: 'E-Mail vorbereitet',
+        description: 'Falls kein Mailprogramm öffnet, kopieren Sie den Inhalt bitte manuell.',
+      })
+    }
   }
 
   return (
-    <div className="calculator-actions">
-      <div className="calculator-actions-buttons">
-        <button
-          className="calculator-action-btn icon-only"
-          type="button"
-          onClick={handlePrint}
-          aria-label="Berechnung drucken"
-          title="Drucken"
-        >
+    <div className="calculator-actions lg">
+      <GlassButtonGroup aria-label="Berechnung teilen" size="md">
+        <GlassButtonGroupItem onClick={handlePrint} aria-label="Berechnung drucken" title="Drucken">
           <PrintIcon />
-        </button>
-        <button
-          className="calculator-action-btn icon-only"
-          type="button"
+        </GlassButtonGroupItem>
+        <GlassButtonGroupItem
           onClick={handleMail}
           aria-label="Berechnung per E-Mail teilen"
           title="E-Mail"
         >
           <MailIcon />
-        </button>
-      </div>
-      {status ? (
-        <span className={`calculator-action-status is-${status.tone}`} aria-live="polite">
-          {status.message}
-        </span>
-      ) : null}
+        </GlassButtonGroupItem>
+      </GlassButtonGroup>
     </div>
   )
 }

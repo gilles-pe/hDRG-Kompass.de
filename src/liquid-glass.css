@@ -1,0 +1,49 @@
+/*
+ * Tailwind v4 for the vendored Liquid Glass components only.
+ * No preflight: the site's own reset and styles in index.css / App.css stay in charge.
+ * Utilities sit in a cascade layer, so unlayered site CSS always wins over them.
+ */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
+
+@source './components/liquid-glass';
+@source './components/glass';
+
+/* The site has no dark mode: keep the kit light even when the OS is dark. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * The part of Tailwind's preflight the kit relies on, scoped to `.lg` wrappers
+ * (and the glass hosts themselves) so the site's own buttons and inputs keep their look.
+ */
+@layer base {
+  :where(.lg, [data-glass-host]),
+  :where(.lg, [data-glass-host]) *,
+  :where(.lg, [data-glass-host]) ::before,
+  :where(.lg, [data-glass-host]) ::after {
+    border: 0 solid;
+  }
+
+  :where(.lg, [data-glass-host]) :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    background-color: transparent;
+    border-radius: 0;
+    appearance: none;
+  }
+
+  :where(.lg, [data-glass-host]) :where(button) {
+    cursor: pointer;
+  }
+
+  :where(.lg, [data-glass-host]) :where(svg, canvas, img) {
+    display: block;
+    vertical-align: middle;
+  }
+
+  :where(.lg, [data-glass-host]) :where(ol, ul) {
+    list-style: none;
+  }
+}
