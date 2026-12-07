@@ -65,8 +65,8 @@ function PartnerAccessPage() {
   const capacityRef = useRef<HTMLCanvasElement | null>(null)
   const catalogRef = useRef<HTMLCanvasElement | null>(null)
   const [isDocEaseOpen, setIsDocEaseOpen] = useState(false)
-  const heroImageUrl = `${import.meta.env.BASE_URL}Arzthelferin_Rezeption.jpg`
-  const docEaseTeaserUrl = `${import.meta.env.BASE_URL}DocEaseTeaser.jpg`
+  const heroImageUrl = `${import.meta.env.BASE_URL}Arzthelferin_Rezeption.webp`
+  const docEaseTeaserUrl = `${import.meta.env.BASE_URL}DocEaseTeaser.webp`
 
   useEffect(() => {
     document.body.classList.add('partner-access-bg')
@@ -676,12 +676,14 @@ function PartnerAccessPage() {
                 <img
                   src={docEaseTeaserUrl}
                   alt="DocEase Teaser"
+                  loading="lazy"
+                  decoding="async"
                   style={{ width: '100%', display: 'block' }}
                 />
                 <AiImageBadge />
               </div>
               <ul style={{ margin: 0, paddingLeft: '1.2rem' }}>
-                <li>gehärteter Chatassistent, DSVGO konform</li>
+                <li>gehärteter Chatassistent, DSGVO-konform</li>
                 <li>Digitales Nachschlagewerk mit Ihren Praxis-SOPs</li>
                 <li>Digitaler Coach für Ihr Team</li>
                 <li>Trainingstool für Ihre Praxis / MVZ</li>

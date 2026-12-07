@@ -11,7 +11,6 @@ type NavItem = {
 const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Start', end: true },
   { to: '/hybrid-drg', label: 'Hybrid-DRG' },
-  { to: '/customer-access', label: 'Praxis Organisation' },
   { to: '/kontakt', label: 'Kontakt' },
 ]
 
