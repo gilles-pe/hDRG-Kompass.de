@@ -221,11 +221,10 @@
   min-height: 44px;
   padding: 0.45rem 0.72rem;
   border-radius: var(--radius-md);
-  border-right: 3px solid transparent;
   color: var(--muted);
   font-weight: 500;
   text-align: right;
-  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .mobile-nav a:hover {
@@ -235,8 +234,7 @@
 
 .mobile-nav a.active {
   color: var(--secondary-strong);
-  background: rgba(34, 184, 176, 0.08);
-  border-right-color: var(--secondary);
+  background: rgba(34, 184, 176, 0.1);
   font-weight: 600;
 }
 
@@ -1142,22 +1140,18 @@
 }
 
 .info-tile {
-  border-left: 3px solid var(--secondary);
-  padding-left: 1rem;
-  background: transparent;
-  border-radius: 0;
-  padding: 0.2rem 0 0.2rem 1rem;
-  border-top: none;
-  border-right: none;
-  border-bottom: none;
+  padding: 1rem 1.1rem;
+  background: rgba(34, 184, 176, 0.06);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
 }
 
 .callout {
   margin-top: 1.5rem;
   padding: 1rem 1.2rem;
-  background: rgba(34, 184, 176, 0.08);
-  border-left: 4px solid var(--secondary);
-  border-radius: var(--radius-sm);
+  background: rgba(34, 184, 176, 0.06);
+  border: 1px solid rgba(34, 184, 176, 0.28);
+  border-radius: var(--radius-md);
 }
 
 .principle-grid {
