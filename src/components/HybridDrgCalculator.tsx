@@ -1,5 +1,7 @@
 import { useId, useMemo, useState } from 'react'
 import CalculatorShareActions from './CalculatorShareActions'
+import { GlassTabs } from './liquid-glass/glass-tabs'
+import { RangeSlider } from './liquid-glass/controls/RangeSlider'
 import type { HybridDrgProcedure } from '../data/hybridDrgProcedures'
 import { buildPageLevelUrl } from '../utils/calculatorShare'
 import { dateTimeFormatter, formatCurrency } from '../utils/formatters'
@@ -18,7 +20,7 @@ type StayMode = 'same_day' | 'overnight'
 
 const STAY_MODE_LABELS: Record<StayMode, string> = {
   same_day: 'Ohne Übernachtung (Aufnahme und Entlassung am selben Tag)',
-  overnight: 'Mit Übernachtung',
+  overnight: 'Mit Übernachtung'
 }
 
 function getCasePrice(procedure: HybridDrgProcedure, stayMode: StayMode) {
@@ -151,52 +153,52 @@ function HybridDrgCalculator({
             ))}
           </select>
         </label>
-        <label className="field hybrid-calc-select">
-          <span>Aufenthalt</span>
-          <select
-            value={stayMode}
-            onChange={(event) => setStayMode(event.target.value as StayMode)}
-          >
-            <option value="same_day">{STAY_MODE_LABELS.same_day}</option>
-            <option value="overnight">{STAY_MODE_LABELS.overnight}</option>
-          </select>
-        </label>
-        <label className="slider-field">
-          <span className="slider-label">
-            OPs pro Woche
-            <span className="slider-value">{opsPerWeek}</span>
+        <div className="field hybrid-calc-stay">
+          <span aria-hidden="true">Aufenthalt</span>
+          <div className="lg">
+            <GlassTabs
+              aria-label="Aufenthalt"
+              size="lg"
+              value={stayMode}
+              onValueChange={(value) => {
+                if (value === 'same_day' || value === 'overnight') setStayMode(value)
+              }}
+              options={[
+                { value: 'same_day', label: 'Ohne Übernachtung' },
+                { value: 'overnight', label: 'Mit Übernachtung' }
+              ]}
+            />
+          </div>
+          <span className="hybrid-calc-stay-hint">
+            {stayMode === 'same_day'
+              ? 'Aufnahme und Entlassung am selben Kalendertag, Preis nach Anlage 2b'
+              : 'Preis nach Anlage 2a'}
           </span>
-          <input
-            type="range"
-            min={1}
-            max={40}
-            value={opsPerWeek}
-            onChange={(event) => setOpsPerWeek(Number(event.target.value))}
-          />
-          <span className="slider-hint">
-            <span>1</span>
-            <span>20</span>
-            <span>40</span>
-          </span>
-        </label>
-        <label className="slider-field">
-          <span className="slider-label">
-            Wochen pro Jahr
-            <span className="slider-value">{weeksPerYear}</span>
-          </span>
-          <input
-            type="range"
-            min={1}
-            max={52}
-            value={weeksPerYear}
-            onChange={(event) => setWeeksPerYear(Number(event.target.value))}
-          />
-          <span className="slider-hint">
-            <span>1</span>
-            <span>26</span>
-            <span>52</span>
-          </span>
-        </label>
+        </div>
+        <div className="slider-field">
+          <div className="lg">
+            <RangeSlider
+              label="OPs pro Woche"
+              min={1}
+              max={40}
+              value={opsPerWeek}
+              onChange={setOpsPerWeek}
+              color="#0f7f7a"
+            />
+          </div>
+        </div>
+        <div className="slider-field">
+          <div className="lg">
+            <RangeSlider
+              label="Wochen pro Jahr"
+              min={1}
+              max={52}
+              value={weeksPerYear}
+              onChange={setWeeksPerYear}
+              color="#0f7f7a"
+            />
+          </div>
+        </div>
       </div>
 
       <div className="result-card">
@@ -226,19 +228,13 @@ function HybridDrgCalculator({
           </div>
           <div className="price-card">
             <span className="price-label">Basis-Erlös pro Fall</span>
-            <div className="price-value price-value--secondary">
-              {formatCurrency(casePrice)}
-            </div>
+            <div className="price-value price-value--secondary">{formatCurrency(casePrice)}</div>
           </div>
         </div>
 
-        <div className="result-formula">
-          Formel: {FORMULA_TEXT}
-        </div>
+        <div className="result-formula">Formel: {FORMULA_TEXT}</div>
 
-        <div className="card-footer-disclaimer">
-          {BASE_DISCLAIMER_TEXT}
-        </div>
+        <div className="card-footer-disclaimer">{BASE_DISCLAIMER_TEXT}</div>
       </div>
     </div>
   )

@@ -26,10 +26,14 @@
   --radius-pill: 999px;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* In a cascade layer so the Tailwind utilities of the Liquid Glass components
+   (src/liquid-glass.css) can still set margin and padding. */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
 }
 
 body {

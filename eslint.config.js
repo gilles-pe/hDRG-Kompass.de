@@ -6,7 +6,8 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  // src/components/liquid-glass is vendored verbatim (see its README)
+  globalIgnores(['dist', 'src/components/liquid-glass']),
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
