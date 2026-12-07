@@ -24,7 +24,7 @@ React 19 SPA with build-time prerendering, deployed to GitHub Pages at `www.hdrg
 
 **Data:** `src/data/hybridDrgProcedures.ts` - typed static list of medical procedures (`HybridDrgProcedure[]`) with pricing. The only "database".
 
-**State:** Local `useState` only, no global state library. `AnnouncementBanner` persists dismiss state to `localStorage` (5-day TTL).
+**State:** Local `useState` only, no global state library.
 
 **URL state for calculator sharing:** `src/utils/calculatorShare.ts` - builds share URLs, handles print (DOM clone), and email/clipboard fallback.
 

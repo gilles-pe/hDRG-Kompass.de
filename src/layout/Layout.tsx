@@ -3,7 +3,6 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { getPageMeta, NOT_FOUND_ROBOTS_ID } from '../data/pageMeta'
 import Header from './Header'
 import Footer from './Footer'
-import AnnouncementBanner from '../components/AnnouncementBanner'
 import { SiteToaster } from '../components/glass/LazyGlass'
 
 function Layout() {
@@ -19,7 +18,6 @@ function Layout() {
 
   return (
     <div className="site">
-      <AnnouncementBanner />
       <Header />
       <main className="main">
         <Outlet />
