@@ -7,7 +7,7 @@ function Footer() {
       <div className="container footer-inner">
         <div>
           <div className="footer-brand">hDRG-Kompass.de</div>
-          <p className="footer-note">Neutrale Informationsplattform zu Hybrid-DRG für Praxen.</p>
+          <p className="footer-note">Informationen zur Hybrid-DRG für Praxen und MVZ.</p>
           <p className="footer-note">
             Betrieben von der Sanoom GmbH:{' '}
             <a href={SANOOM_URL} target="_blank" rel="noopener">
@@ -15,9 +15,9 @@ function Footer() {
             </a>
           </p>
           <div className="footer-cta">
-            <p className="footer-cta-title">Es kann so einfach sein</p>
+            <p className="footer-cta-title">Fragen zur Hybrid-DRG?</p>
             <Link className="button primary" to="/kontakt?focus=form&source=footer">
-              Gespräch anfragen
+              Schreiben Sie uns
             </Link>
           </div>
         </div>

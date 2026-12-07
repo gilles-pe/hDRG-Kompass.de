@@ -140,7 +140,7 @@ function CustomerAccessPage() {
         marginChartInstance.current = new Chart(marginCanvas, {
           type: 'doughnut',
           data: {
-            labels: ['Profit', 'Einkauf', 'Admin/Stress', 'Fixkosten'],
+            labels: ['Ergebnis', 'Einkauf', 'Zeitverlust', 'Fixkosten'],
             datasets: [
               {
                 data: [0, 0, 0, FIX_COST_PERCENT],
@@ -221,26 +221,25 @@ function CustomerAccessPage() {
         <div className="container partner-hero-content">
           <span className="eyebrow">Angebot der Sanoom GmbH, Betreiber von hDRG-Kompass.de</span>
           <h1>
-            Mehr OP-Kapazität.
+            OP-Material, Sets und Praxisbedarf
             <br />
-            <span>Weniger Bürokratie im Alltag.</span>
+            <span>über eine Plattform bestellt.</span>
           </h1>
           <p className="hero-lead">
-            Sanoom schafft die operative Infrastruktur, damit Ihr
-            Team schneller arbeitet und die Marge pro Eingriff stabil steigt; hDRG und
-            Praxismanagement kann so einfach sein.
+            Sanoom liefert Praxis- und Sprechstundenbedarf, OP-Material und auf Wunsch fertig
+            gepackte Sets je Eingriff. Dazu kommt DocEase, eine Assistenzsoftware für MFA.
           </p>
           <div className="customer-access-proof">
-            <span>Weniger Belastung für MFA</span>
-            <span>Bessere Planbarkeit für Ärzt:innen</span>
-            <span>DSGVO-konforme AI Assistenz</span>
+            <span>Weniger Bestellaufwand für MFA</span>
+            <span>Material passend zum OP-Plan</span>
+            <span>DSGVO-konforme KI-Assistenz</span>
           </div>
           <div className="customer-access-hero-actions">
             <a className="button primary" href="#oekonomie">
-              Profit-Rechner ansehen
+              Zum Rechner
             </a>
             <Link className="button secondary" to="/kontakt?focus=form&source=customer-hero">
-              Praxisgespräch buchen
+              Gespräch anfragen
             </Link>
           </div>
           <div className="customer-access-hero-stats">
@@ -255,28 +254,25 @@ function CustomerAccessPage() {
       <section className="section partner-section" id="transformation">
         <div className="container">
           <div className="customer-section-intro">
-            <h2>Was Ihr Team spürt</h2>
+            <h2>Im Praxisalltag</h2>
           </div>
           <div className="customer-focus-grid">
             <article className="customer-focus-card">
-              <h3>Stabiler OP-Flow</h3>
-              <p>Weniger Materiallücken und klarere Abläufe in Vorbereitung und Nachbereitung.</p>
+              <h3>Das Material ist da</h3>
+              <p>Weniger Lücken am OP-Tag und klarere Abläufe vor und nach dem Eingriff.</p>
             </article>
             <article className="customer-focus-card">
-              <h3>Mehr Zeit am Patienten</h3>
-              <p>
-                Logistik, Plattform und Assistenz reduzieren Suchzeiten, Rückfragen und unnötige
-                Admin-Schleifen.
-              </p>
+              <h3>Mehr Zeit für Patienten</h3>
+              <p>Weniger Suchen, weniger Rückfragen, weniger Bestellschleifen.</p>
             </article>
             <article className="customer-focus-card">
-              <h3>Wirtschaftlich klar</h3>
-              <p>Fixvergütung bleibt profitabel, weil Ineffizienzen systematisch gesenkt werden.</p>
+              <h3>Kosten im Blick</h3>
+              <p>Bei fester Pauschale bleibt mehr übrig, wenn weniger Zeit und Material verloren gehen.</p>
             </article>
           </div>
           <div className="partner-grid customer-main-grid">
             <div className="partner-card">
-              <h2>Die Dynamik der Hybrid-DRG für Praxen</h2>
+              <h2>Wie der Katalog gewachsen ist</h2>
               <p>
                 Der Katalog ist schnell gewachsen: von 12 Hybrid-DRGs im Jahr 2024 über 22 in 2025
                 und 69 in 2026 auf 90 im Jahr 2027. Zum 1. Januar 2028 entfällt die Hybrid-DRG.
@@ -311,27 +307,26 @@ function CustomerAccessPage() {
         <div className="container">
           <div className="partner-grid customer-main-grid">
             <div className="partner-card">
-              <h3>Ökonomie und Teambindung im echten Praxisbetrieb</h3>
+              <h3>Pauschale, Kosten und Personal</h3>
               <p>
-                Da die Hybrid-DRG als Pauschalvergütung fungiert, wird die Prozesskontrolle zum
-                entscheidenden Rentabilitätsfaktor. In einem Flatrate-System reduziert jede
-                operative Ineffizienz direkt Ihr Ergebnis. Gleichzeitig ist Ihr Fachpersonal Ihre
-                wertvollste Ressource: Wir senken die kognitive Belastung, um Raum für die
-                medizinische Kernarbeit zu schaffen und Fachkräfte langfristig zu binden.
+                Die Hybrid-DRG ist eine Pauschale. Jede Minute Leerlauf und jede Fehlbestellung geht
+                damit direkt vom Ergebnis ab. Gleichzeitig ist gutes Fachpersonal knapp. Wenn MFA
+                weniger Zeit mit Bestellungen und Rückfragen verbringen, bleibt mehr Zeit für die
+                Patienten, und der Arbeitstag wird ruhiger.
               </p>
               <div className="partner-feature-grid customer-mini-metrics customer-logic-grid">
                 <div className="partner-card customer-logic-card">
-                  <h4>Flatrate-Logik</h4>
+                  <h4>Fester Erlös</h4>
                   <p>
-                    Fixe Erlöse erfordern strikt kontrollierte Kostenstrukturen. Jede Minute
-                    Suchzeit oder Fehlbestellung ist ein direkter Margenverlust.
+                    Wenn der Erlös feststeht, entscheiden die Kosten. Suchzeit und Fehlbestellungen
+                    gehen direkt von der Marge ab.
                   </p>
                 </div>
                 <div className="partner-card customer-logic-card">
-                  <h4>Mitarbeiter-Komfort</h4>
+                  <h4>Personal halten</h4>
                   <p>
-                    Weniger Stress durch digitale Assistenz führt zu höherer Bindung und weniger
-                    Fluktuation in einem umkämpften Personalmarkt.
+                    Wer im Alltag weniger Stress hat, bleibt eher. Bei knappem Fachpersonal zählt
+                    das.
                   </p>
                 </div>
               </div>
@@ -351,7 +346,7 @@ function CustomerAccessPage() {
               </div>
               <div className="customer-slider-panel">
                 <label className="customer-slider-row">
-                  <strong>Team-Ineffizienzen: {efficiency}%</strong>
+                  <strong>Zeitverlust im Team: {efficiency}%</strong>
                   <input
                     className="customer-slider"
                     type="range"
@@ -374,7 +369,7 @@ function CustomerAccessPage() {
                 </label>
                 <div className="customer-profit-highlight">
                   <h4>{profitValue.toLocaleString('de-DE')} €</h4>
-                  <p>Tages-Profit bei 20.000 Euro Umsatz</p>
+                  <p>Ergebnis pro Tag bei 20.000 Euro Umsatz</p>
                 </div>
               </div>
             </div>
@@ -405,12 +400,11 @@ function CustomerAccessPage() {
       <section className="section partner-section" id="loesung">
         <div className="container">
           <div className="partner-section-header">
-            <h2>Der Sanoom-Beitrag zu Ihrer Praxis</h2>
+            <h2>Was Sanoom anbietet</h2>
             <p>
-              Ganzheitliche Unterstützung für Material, Logistik und digitale Assistenz im
-              laufenden Betrieb. Als One-Stop-Shop bieten wir alles in einer Plattform: von Praxis-
-              und Sprechstundenbedarf bis zu OP-Materialien für die neuen hDRG. So wird aus
-              Komplexität ein klarer, alltagstauglicher Ablauf.
+              Material, Logistik und digitale Assistenz für den laufenden Betrieb. Über eine
+              Plattform bestellen Sie Praxis- und Sprechstundenbedarf ebenso wie OP-Material für
+              Hybrid-DRG-Eingriffe.
             </p>
             <p>
               <a className="text-link" href={SANOOM_URL} target="_blank" rel="noopener">
@@ -420,31 +414,31 @@ function CustomerAccessPage() {
           </div>
           <div className="partner-feature-grid customer-solution-grid">
             <div className="partner-card">
-              <h3>Optimale Patientenversorgung durch Prozesssicherheit</h3>
+              <h3>Material je Eingriff</h3>
               <p>
-                Wir liefern die Ware und Ausrüstung, welche für spezifische Eingriffe benötigt
-                werden – auf Wunsch als konfektionierte Sets für einen risikoarmen Start.
+                Wir liefern Ware und Ausrüstung für bestimmte Eingriffe, auf Wunsch als fertig
+                gepackte Sets. Das macht den Start leichter.
               </p>
             </div>
             <div className="partner-card">
-              <h3>Mitarbeiterbindung durch operative Entlastung</h3>
+              <h3>Eine Bestellung statt vieler Lieferanten</h3>
               <p>
-                Sanoom konsolidiert das Management hunderter Lieferanten in einer Schnittstelle. Wir
-                senken die administrative Last und schaffen Raum für die Kernarbeit.
+                Sanoom bündelt Hunderte Lieferanten über eine Schnittstelle. Das spart Ihrem Team
+                Verwaltungsarbeit.
               </p>
             </div>
             <div className="partner-card">
-              <h3>Wirtschaftliche Skalierung und Einkaufsvorteile</h3>
+              <h3>Gemeinsam einkaufen</h3>
               <p>
-                Wir aggregieren den Bedarf von Praxen, um strukturelle Nachteile gegenüber Kliniken
-                zu nivellieren und Einkaufskonditionen nachhaltig zu schützen.
+                Wir bündeln den Bedarf vieler Praxen. Das verringert den Nachteil gegenüber Kliniken
+                beim Einkauf.
               </p>
             </div>
             <div className="partner-card">
-              <h3>Wettbewerbsfähigkeit im dynamischen Umfeld</h3>
+              <h3>Mehr Fälle, feste Abläufe</h3>
               <p>
-                Die Bewältigung hoher Fallzahlen erfordert Prozessdisziplin. Wir liefern die
-                Infrastruktur, damit die Wertschöpfung vollständig in Ihrem MVZ verbleibt.
+                Hohe Fallzahlen gehen nur mit festen Abläufen. Wir liefern die Logistik dafür, damit
+                Eingriffe und Erlös in Ihrer Praxis oder Ihrem MVZ bleiben.
               </p>
             </div>
           </div>
@@ -452,11 +446,10 @@ function CustomerAccessPage() {
           <div className="customer-spacer" />
 
           <div className="partner-cta-card customer-main-cta">
-            <h2>Sanoom ist Ihr strategischer Partner für Wachstum.</h2>
+            <h2>Sprechen wir über Ihre Praxis</h2>
             <p>
-              Wir schaffen die operative Kapazität, damit Ihr MVZ die Marktanteile des stationären
-              Bereichs profitabel übernehmen kann. Mit einem System, das den Einstieg spürbar
-              erleichtert und Ihr Team sofort entlastet.
+              Wenn Sie mehr ambulante Eingriffe übernehmen wollen, sprechen wir gern über Material,
+              Sets und Abläufe in Ihrer Praxis oder Ihrem MVZ.
             </p>
             <Link className="button primary" to="/kontakt?focus=form&source=customer-cta">
               Gespräch anfragen
@@ -467,16 +460,14 @@ function CustomerAccessPage() {
 
           <div className="partner-cta customer-docease">
             <span className="eyebrow">DocEase</span>
-            <h2>Intelligente Assistenz mit DocEase</h2>
+            <h2>DocEase: Assistenzsoftware für MFA</h2>
             <p>
-              Die Integration der DocEase-Assistenzsoftware entlastet Ihre MFA direkt am Arbeitsplatz.
-              Durch standardisierte, digitale Unterstützung bei komplexen administrativen Abläufen
-              wird die kognitive Belastung gesenkt. Dies sichert eine hohe Prozessqualität bei
-              steigenden Fallzahlen und ermöglicht Ihrem Team einen sicheren &amp; datenschutzkonformen
-              Eintritt in die AI-Welt.
+              DocEase hilft MFA am Arbeitsplatz bei Verwaltungsaufgaben und greift dabei auf die SOPs
+              Ihrer Praxis zurück. Die Software ist DSGVO-konform und ein überschaubarer Einstieg in
+              KI im Praxisalltag.
             </p>
             <a className="button primary" href="https://docease.my-ai.coach/">
-              DocEase Demo Testen
+              DocEase ausprobieren
             </a>
             <div
               style={{
@@ -517,8 +508,8 @@ function CustomerAccessPage() {
                 <AiImageBadge />
               </div>
               <ul className="customer-docease-list">
-                <li>gehärteter Chatassistent, DSGVO-konform</li>
-                <li>Digitales Nachschlagewerk mit Ihren Praxis-SOPs</li>
+                <li>Abgesicherter Chatassistent, DSGVO-konform</li>
+                <li>Ihre Praxis-SOPs als digitales Nachschlagewerk</li>
                 <li>Digitaler Coach für Ihr Team</li>
                 <li>Trainingstool für Ihre Praxis / MVZ</li>
               </ul>

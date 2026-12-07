@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Accordion, { type AccordionItem } from '../components/Accordion'
 import AiImageBadge from '../components/AiImageBadge'
 import HybridDrgCalculator from '../components/HybridDrgCalculator'
@@ -66,20 +67,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Ambulante Interventionen sind klinisch etabliert; im Praxis-OP profitieren Sie von klaren
-          Abläufen, verlässlichen Sachkosten und einer konsistenten Patientenführung.
+          Ambulante Interventionen sind klinisch etabliert. In der Praxis hängt die Rechnung vor
+          allem an den Sachkosten für Katheter, Stents und Aggregate, die in der Pauschale stecken.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Kontinuierliche Patientenführung ohne Klinikbruch</li>
-              <li>Planbare Terminierung und kurze Wege</li>
-              <li>Reduzierte Liegezeiten, höhere Patientensicherheit</li>
+              <li>Dieselbe Praxis vor, während und nach dem Eingriff</li>
+              <li>Fester Termin, kurze Wege</li>
+              <li>Kein oder nur ein kurzer stationärer Aufenthalt</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Angiographie-Anlage (LHK)</li>
               <li>Monitoring- und Notfall-Setup</li>
@@ -103,21 +104,21 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Hohe Fallzahlen in Knie-, Schulter-, Hand- und Fußchirurgie verlangen eine saubere
-          Standardisierung der Instrumente, Sets und OP-Zeiten. Das schafft messbare Effizienz,
-          Ergebnisqualität und kalkulierbare Materialkosten.
+          Knie, Schulter, Hand und Fuß bringen viele Fälle mit ähnlichen Abläufen. Wer Instrumente,
+          Sets und OP-Zeiten vereinheitlicht, kennt seine Materialkosten je Eingriff und kann sie
+          gegen die Pauschale rechnen.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Breites Spektrum von Knie/Schulter bis Hand/Fuß aus einer Hand</li>
-              <li>Hohe Routine und reproduzierbare Ergebnisse</li>
-              <li>Schnelle Mobilisation, kurze Erholungszeiten und klare Nachsorge</li>
+              <li>Knie, Schulter, Hand und Fuß in einer Praxis</li>
+              <li>Operateure mit viel Routine im jeweiligen Eingriff</li>
+              <li>Früh wieder mobil, mit klar geregelter Nachsorge</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Arthroskopie-Turm</li>
               <li>Fluid-Management</li>
@@ -143,20 +144,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Volumenstarke Eingriffe profitieren von standardisierten OP-Abläufen, klaren
-          Materialkörben und strikter Kostenkontrolle.
+          Bei Hernien und Gallenblase kommen viele Fälle zusammen. Mit festen Abläufen und einem
+          festen Materialkorb je Eingriff lassen sich die Kosten je Fall gut kontrollieren.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Planbare OP-Termine ohne Klinikverschiebung</li>
-              <li>Kontinuierliche Betreuung in vertrauter Umgebung</li>
-              <li>Moderne Recovery- und Nachsorgeprozesse</li>
+              <li>Fester OP-Termin, der nicht dem Klinikbetrieb weichen muss</li>
+              <li>Betreuung durch dieselbe Praxis</li>
+              <li>Aufwachen und Nachsorge in der Praxis</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Laparoskopie-Turm & CO2-Insufflator</li>
               <li>HF-Chirurgie</li>
@@ -180,20 +181,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Endourologische Eingriffe werden durch stabile Logistik, sichere Prozessketten und moderne
-          Technik besonders effizient.
+          Endourologische Eingriffe brauchen Laser, Spüllösungen und oft einen C-Bogen. Ob sie in der
+          Praxis gut laufen, hängt an Technik, Aufbereitung und verlässlicher Lieferung.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Diskrete Versorgung in vertrauter Struktur</li>
-              <li>Planbare Abläufe ohne Klinikverschiebung</li>
-              <li>Kontinuität in Behandlung und Nachsorge</li>
+              <li>Diskrete Behandlung in der eigenen Praxis</li>
+              <li>Fester Termin, der nicht dem Klinikbetrieb weichen muss</li>
+              <li>Behandlung und Nachsorge in derselben Praxis</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Endourologie-Video-Turm</li>
               <li>Laser-System</li>
@@ -217,20 +218,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Varizen-Eingriffe sind gut standardisierbar und erlauben eine klare Planung von Material
-          und OP-Zeiten.
+          Varizen-Eingriffe laufen sehr gleichförmig ab. Material und OP-Zeiten lassen sich deshalb gut
+          planen.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Hohe Patientenzufriedenheit durch kurze Aufenthalte</li>
-              <li>Therapie in vertrauter Praxisumgebung</li>
-              <li>Kurze Rekonvaleszenz</li>
+              <li>Kurzer Aufenthalt</li>
+              <li>Behandlung in der bekannten Praxis</li>
+              <li>Kurze Erholungszeit</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Duplex-Sonographie</li>
               <li>Laser/RF-Generator</li>
@@ -254,20 +255,21 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Vertrauensbasierte Versorgung und investitionsintensive Instrumente erfordern verlässliche
-          Prozessketten und eine ruhige OP-Logistik.
+          Viele Patientinnen kennen ihre Praxis seit Jahren. Dem stehen teure Geräte wie
+          Laparoskopie-Turm und Morcellator gegenüber, die sich nur bei verlässlicher Auslastung
+          rechnen.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Ruhige, vertraute Umgebung für sensible Indikationen</li>
-              <li>Schonende minimal-invasive Verfahren mit klarer Selektion</li>
-              <li>Planbare Nachsorge und kurze Wege</li>
+              <li>Ruhige, bekannte Umgebung bei sensiblen Eingriffen</li>
+              <li>Minimal-invasive Verfahren bei passender Indikation</li>
+              <li>Nachsorge in derselben Praxis, kurze Wege</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Laparoskopie-Turm</li>
               <li>Morcellator & Instrumente</li>
@@ -291,20 +293,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Standardisierte Eingriffe mit klaren Hygiene- und Lagerungsstandards ermöglichen eine
-          effiziente OP-Planung.
+          Eingriffe an Septum und Nasennebenhöhlen laufen weitgehend standardisiert. Feste Regeln für
+          Hygiene und Lagerung machen die OP-Planung einfach.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Ruhige Umgebung ohne Klinikbelastung</li>
-              <li>Kurze Terminfenster mit planbaren OP-Zeiten</li>
-              <li>Schonende RF-Verfahren strukturiert integrierbar</li>
+              <li>Kein Klinikbetrieb drumherum</li>
+              <li>Kurze Terminfenster und feste OP-Zeiten</li>
+              <li>Schonende Radiofrequenz-Verfahren</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>HNO-Turm & Shaver</li>
               <li>RF-Generator</li>
@@ -328,20 +330,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Diskretion, planbare Abläufe und ein ruhiges Setting sind zentrale Erfolgsfaktoren für
-          diese Eingriffe.
+          Bei proktologischen Eingriffen zählen Diskretion und ein ruhiger Ablauf. Die Eingriffe sind
+          meist kurz, die Entlassung folgt schnell.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Patienten</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Diskrete Versorgung in vertrauter Umgebung</li>
-              <li>Kurze Eingriffe mit schneller Entlassung</li>
-              <li>Kontinuität in Betreuung und Nachsorge</li>
+              <li>Diskrete Behandlung in der bekannten Praxis</li>
+              <li>Kurzer Eingriff, schnelle Entlassung</li>
+              <li>Behandlung und Nachsorge in derselben Praxis</li>
             </ul>
           </div>
           <div>
-            <h3>Notwendige Ausstattung</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Steinschnittlagerung</li>
               <li>Rektoskopie-Instrumente</li>
@@ -365,20 +367,20 @@ const specialties: AccordionItem[] = [
     content: (
       <div className="accordion-content">
         <p>
-          Kombination aus hDRG-Eingriffen und hohem EBM/GOÄ-Volumen verlangt eine sichere
-          Aufbereitungs- und Prozesslogik.
+          In der Gastroenterologie laufen Hybrid-DRG-Eingriffe neben vielen EBM- und GOÄ-Leistungen.
+          Die Aufbereitung der Endoskope muss beides tragen.
         </p>
         <div className="accordion-columns">
           <div>
-            <h3>Nutzen für Ärztinnen & Ärzte</h3>
+            <h3>Für Patienten</h3>
             <ul>
-              <li>Ruhige Sedierung in vertrauter Umgebung</li>
-              <li>Diskrete Vorsorge mit hoher Akzeptanz</li>
-              <li>Kurze Aufenthaltsdauer und klare Nachsorge</li>
+              <li>Sedierung in ruhiger, bekannter Umgebung</li>
+              <li>Diskrete Vorsorge, die Patienten eher annehmen</li>
+              <li>Kurzer Aufenthalt, klare Nachsorge</li>
             </ul>
           </div>
           <div>
-            <h3>Für Praxisteam & MFA</h3>
+            <h3>Ausstattung</h3>
             <ul>
               <li>Endoskopie-Turm</li>
               <li>Aufbereitung (RDG-E)</li>
@@ -428,25 +430,24 @@ function FachbereichePage() {
         <div className="container split fach-hero-layout">
           <div className="fach-hero-copy">
             <p className="eyebrow">Fachbereiche</p>
-            <h1>Fachbereiche für den ambulanten OP-Betrieb</h1>
+            <h1>Hybrid-DRG-Eingriffe nach Fachbereich</h1>
             <p className="hero-lead">
-              Diese fachspezifische Aufarbeitung unterstützt Ärztinnen, Ärzte und MFA bei der
-              strukturierten Planung ambulanter Eingriffe. Sie umfasst 9 Fachbereiche inklusive
-              relevanter hDRG-Eingriffe, Pauschalen und Checklisten. Eine OP-Kalkulation 
-              dient dabei als Grundlage für die betriebswirtschaftliche
-              Planung im Praxisalltag.
+              Für 9 Fachbereiche finden Sie hier die Hybrid-DRG-Eingriffe mit ihrer Pauschale 2027, die
+              übliche Ausstattung und einen Rechner für das Jahresvolumen. Gedacht ist das für
+              Ärztinnen, Ärzte und MFA, die ambulante Eingriffe planen und durchrechnen.
             </p>
             <p className="muted">
-              Die Nutzung dieser Unterlagen sowie die Umsetzung der Kalkulationen erfolgen
-              eigenverantwortlich; eine Haftung für Richtigkeit oder Vollständigkeit kann nicht übernommen werden.
-              Für weiterführende Details oder bei spezifischen Rückfragen können Sie sich jederzeit
-              unverbindlich informieren. Wir stehen Ihnen für einen fachlichen Austausch und zur
-              Klärung Ihrer Fragen gerne zur Verfügung.
+              Alle Angaben ohne Gewähr. Die Rechner ersetzen keine eigene Kalkulation. Fragen
+              beantworten wir gern über die{' '}
+              <Link className="text-link" to="/kontakt">
+                Kontaktseite
+              </Link>
+              .
             </p>
             <div className="fach-hero-meta">
               <span>9 Fachbereiche</span>
               <span>hDRG-Katalog 2027</span>
-              <span>inkl. OP-Kalkulation</span>
+              <span>mit Rechner</span>
             </div>
           </div>
           <div className="hero-visuals">
