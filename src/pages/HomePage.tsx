@@ -45,8 +45,8 @@ function HomePage() {
                   Fachbereich.
                 </p>
                 <div className="home-hero-highlights">
-                  <span>69 Hybrid-DRGs, 904 OPS-Kodes (2026)</span>
-                  <span>Gleiche Pauschale in Klinik und Praxis</span>
+                  <span>90 Hybrid-DRGs, 904 OPS-Kodes (2027)</span>
+                  <span>Ab 2028 entfällt die Hybrid-DRG</span>
                 </div>
                 <div className="hero-actions">
                   <Link className="button primary" to="/fachbereiche">
@@ -117,10 +117,11 @@ function HomePage() {
             <h2>Warum Hybrid-DRG jetzt relevant ist</h2>
             <p>
               Seit 2024 werden ausgewählte Eingriffe gleich vergütet, egal ob sie im Krankenhaus oder in
-              der Praxis stattfinden. 2026 umfasst der Katalog 69 Hybrid-DRGs mit 904 OPS-Kodes. Die
-              Pauschale ist fest und deckt auch die Sachkosten. Ob sich das für eine Praxis rechnet,
-              hängt deshalb weniger am Preis als an den eigenen Abläufen: OP-Sets, Lager,
-              Dokumentation.
+              der Praxis stattfinden. 2027 umfasst der Katalog 90 Hybrid-DRGs mit 904 OPS-Kodes,
+              erstmals mit einer eigenen, niedrigeren Pauschale für Fälle ohne Übernachtung. Zum 1.
+              Januar 2028 entfällt die Hybrid-DRG. Bis dahin ist die Pauschale fest und deckt auch die
+              Sachkosten. Ob sich ein Eingriff für eine Praxis rechnet, hängt deshalb weniger am Preis
+              als an den eigenen Abläufen: OP-Sets, Lager, Dokumentation.
             </p>
           </div>
           <div className="card" data-reveal>
