@@ -11,7 +11,7 @@ function ImpressumPage() {
             22587 Hamburg<br />
             Deutschland
           </p>
-          <p>Vertreten durch den Geschäftsführer: Gilles Penning</p>
+          <p>Vertreten durch den Geschäftsführer: g.penning</p>
           <p>E-Mail: info@sanoom.de</p>
           <p>
             Handelsregister: HRB 194517<br />
