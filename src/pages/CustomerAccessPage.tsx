@@ -226,8 +226,7 @@ function CustomerAccessPage() {
             <span>Weniger Bürokratie im Alltag.</span>
           </h1>
           <p className="hero-lead">
-            Der ambulante Shift ist keine Theorie mehr: In den nächsten Jahren wandern rund 2
-            Millionen OPs in den Praxissektor. Sanoom schafft die operative Infrastruktur, damit Ihr
+            Sanoom schafft die operative Infrastruktur, damit Ihr
             Team schneller arbeitet und die Marge pro Eingriff stabil steigt; hDRG und
             Praxismanagement kann so einfach sein.
           </p>
@@ -246,16 +245,8 @@ function CustomerAccessPage() {
           </div>
           <div className="customer-access-hero-stats">
             <div className="customer-access-hero-stat">
-              <strong>2 Mio.</strong>
-              <small>zusätzliche ambulante Eingriffe bis 2030</small>
-            </div>
-            <div className="customer-access-hero-stat">
               <strong>90 Hybrid-DRGs</strong>
               <small>mit 904 OPS-Kodes im Katalog 2027</small>
-            </div>
-            <div className="customer-access-hero-stat">
-              <strong>10.000-20.000 Euro</strong>
-              <small>Umsatzpotenzial pro OP-Tag und mehr</small>
             </div>
           </div>
         </div>
@@ -293,12 +284,6 @@ function CustomerAccessPage() {
                 AOP-Katalog.
               </p>
               <div className="partner-feature-grid customer-mini-metrics">
-                <div className="partner-card customer-stat-card">
-                  <div className="partner-metric">
-                    <span>10.000-20.000 Euro</span>
-                    <small>Umsatz pro OP-Tag und mehr möglich</small>
-                  </div>
-                </div>
                 <div className="partner-card customer-stat-card">
                   <div className="partner-metric">
                     <span>90</span>
