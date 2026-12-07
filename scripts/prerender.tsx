@@ -5,6 +5,7 @@ import { renderToString } from 'react-dom/server'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 
 import Layout from '../src/layout/Layout'
+import { getPageMeta } from '../src/data/pageMeta'
 import DatenschutzPage from '../src/pages/DatenschutzPage'
 import HomePage from '../src/pages/HomePage'
 import HybridDrgPage from '../src/pages/HybridDrgPage'
@@ -41,11 +42,29 @@ function renderRoute(routePath: string) {
   )
 }
 
-function injectIntoTemplate(htmlTemplate: string, renderedApp: string) {
-  return htmlTemplate.replace(
-    /<div id="root">[\s\S]*?<\/div>/,
-    `<div id="root">${renderedApp}</div>`
-  )
+function escapeAttribute(value: string) {
+  return value.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+}
+
+function injectIntoTemplate(htmlTemplate: string, renderedApp: string, routePath: string) {
+  const meta = getPageMeta(routePath)
+  const canonicalUrl = `https://www.hdrg-kompass.de${routePath === '/' ? '/' : `${routePath}/`}`
+  return htmlTemplate
+    .replace(/<div id="root">[\s\S]*?<\/div>/, `<div id="root">${renderedApp}</div>`)
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeAttribute(meta.title)}</title>`)
+    .replace(
+      /<meta name="description" content="[^"]*" \/>/,
+      `<meta name="description" content="${escapeAttribute(meta.description)}" />`
+    )
+    .replace(
+      /<meta property="og:title" content="[^"]*" \/>/,
+      `<meta property="og:title" content="${escapeAttribute(meta.title)}" />`
+    )
+    .replace(
+      /<meta property="og:description" content="[^"]*" \/>/,
+      `<meta property="og:description" content="${escapeAttribute(meta.description)}" />`
+    )
+    .replace(/<link rel="canonical" href="[^"]*" \/>/, `<link rel="canonical" href="${canonicalUrl}" />`)
 }
 
 function resolveOutputPath(routePath: string) {
@@ -62,7 +81,7 @@ async function main() {
 
   for (const routePath of PRE_RENDER_PATHS) {
     const rendered = renderRoute(routePath)
-    const outputHtml = injectIntoTemplate(htmlTemplate, rendered)
+    const outputHtml = injectIntoTemplate(htmlTemplate, rendered, routePath)
     const outputPath = resolveOutputPath(routePath)
     await mkdir(path.dirname(outputPath), { recursive: true })
     await writeFile(outputPath, outputHtml, 'utf-8')

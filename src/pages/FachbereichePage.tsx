@@ -62,7 +62,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'kardiologie',
     title: 'Kardiologie (PCI & Schrittmacher)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -71,7 +71,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Kontinuierliche Patientenführung ohne Klinikbruch</li>
               <li>Planbare Terminierung und kurze Wege</li>
@@ -79,7 +79,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Angiographie-Anlage (LHK)</li>
               <li>Monitoring- und Notfall-Setup</li>
@@ -99,7 +99,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'orthopaedie',
     title: 'Orthopädie & Sportmedizin (Knie, Schulter, Hand & Fuß)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -109,7 +109,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Breites Spektrum von Knie/Schulter bis Hand/Fuß aus einer Hand</li>
               <li>Hohe Routine und reproduzierbare Ergebnisse</li>
@@ -117,7 +117,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Arthroskopie-Turm</li>
               <li>Fluid-Management</li>
@@ -139,7 +139,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'viszeralchirurgie',
     title: 'Viszeralchirurgie (Hernien & Galle)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -148,7 +148,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Planbare OP-Termine ohne Klinikverschiebung</li>
               <li>Kontinuierliche Betreuung in vertrauter Umgebung</li>
@@ -156,7 +156,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Laparoskopie-Turm & CO2-Insufflator</li>
               <li>HF-Chirurgie</li>
@@ -176,7 +176,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'urologie',
     title: 'Urologie (TUR-P & Harnstein)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -185,7 +185,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Diskrete Versorgung in vertrauter Struktur</li>
               <li>Planbare Abläufe ohne Klinikverschiebung</li>
@@ -193,7 +193,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Endourologie-Video-Turm</li>
               <li>Laser-System</li>
@@ -213,7 +213,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gefaesschirurgie',
     title: 'Gefäßchirurgie (Varizen)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -222,7 +222,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Hohe Patientenzufriedenheit durch kurze Aufenthalte</li>
               <li>Therapie in vertrauter Praxisumgebung</li>
@@ -230,7 +230,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Duplex-Sonographie</li>
               <li>Laser/RF-Generator</li>
@@ -250,7 +250,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gynaekologie',
     title: 'Gynäkologie (LASH & Mamma)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -259,7 +259,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Ruhige, vertraute Umgebung für sensible Indikationen</li>
               <li>Schonende minimal-invasive Verfahren mit klarer Selektion</li>
@@ -267,7 +267,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Laparoskopie-Turm</li>
               <li>Morcellator & Instrumente</li>
@@ -287,7 +287,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'hno',
     title: 'HNO (Septum/NNH & Radiofrequenz)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -296,7 +296,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Ruhige Umgebung ohne Klinikbelastung</li>
               <li>Kurze Terminfenster mit planbaren OP-Zeiten</li>
@@ -304,7 +304,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>HNO-Turm & Shaver</li>
               <li>RF-Generator</li>
@@ -324,7 +324,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'proktologie',
     title: 'Proktologie (Fisteln & Rekonstruktion)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -333,7 +333,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Patienten</h4>
+            <h3>Nutzen für Patienten</h3>
             <ul>
               <li>Diskrete Versorgung in vertrauter Umgebung</li>
               <li>Kurze Eingriffe mit schneller Entlassung</li>
@@ -341,7 +341,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Notwendige Ausstattung</h4>
+            <h3>Notwendige Ausstattung</h3>
             <ul>
               <li>Steinschnittlagerung</li>
               <li>Rektoskopie-Instrumente</li>
@@ -361,7 +361,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gastroenterologie',
     title: 'Gastroenterologie (ERCP & Koloskopie)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -370,7 +370,7 @@ const specialties: AccordionItem[] = [
         </p>
         <div className="accordion-columns">
           <div>
-            <h4>Nutzen für Ärztinnen & Ärzte</h4>
+            <h3>Nutzen für Ärztinnen & Ärzte</h3>
             <ul>
               <li>Ruhige Sedierung in vertrauter Umgebung</li>
               <li>Diskrete Vorsorge mit hoher Akzeptanz</li>
@@ -378,7 +378,7 @@ const specialties: AccordionItem[] = [
             </ul>
           </div>
           <div>
-            <h4>Für Praxisteam & MFA</h4>
+            <h3>Für Praxisteam & MFA</h3>
             <ul>
               <li>Endoskopie-Turm</li>
               <li>Aufbereitung (RDG-E)</li>
@@ -401,11 +401,11 @@ if (proceduresBySection.weitere.length) {
   specialties.push({
     id: 'weitere',
     title: 'Weitere Fachbereiche',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
-          Weitere Hybrid-DRG-Codes aus dem Katalog 2025/2026, die nicht eindeutig einem der
+          Weitere Hybrid-DRG-Codes aus dem Katalog 2027, die nicht eindeutig einem der
           Hauptfachbereiche zugeordnet werden konnten.
         </p>
         <HybridDrgCalculator
@@ -420,7 +420,7 @@ if (proceduresBySection.weitere.length) {
 
 function FachbereichePage() {
   const baseUrl = import.meta.env.BASE_URL
-  const doctorImage = `${baseUrl}Stock.jpg`
+  const doctorImage = `${baseUrl}Stock.webp`
 
   return (
     <div className="page">
@@ -431,7 +431,7 @@ function FachbereichePage() {
             <h1>Fachbereiche für den ambulanten OP-Betrieb</h1>
             <p className="hero-lead">
               Diese fachspezifische Aufarbeitung unterstützt Ärztinnen, Ärzte und MFA bei der
-              strukturierten planung ambulanter Eingriffe. Sie umfasst 12 Fachbereiche inklusive
+              strukturierten Planung ambulanter Eingriffe. Sie umfasst 9 Fachbereiche inklusive
               relevanter hDRG-Eingriffe, Pauschalen und Checklisten. Eine OP-Kalkulation 
               dient dabei als Grundlage für die betriebswirtschaftliche
               Planung im Praxisalltag.
@@ -444,8 +444,8 @@ function FachbereichePage() {
               Klärung Ihrer Fragen gerne zur Verfügung.
             </p>
             <div className="fach-hero-meta">
-              <span>12 Fachbereiche</span>
-              <span>hDRG-Katalog 2025/2026</span>
+              <span>9 Fachbereiche</span>
+              <span>hDRG-Katalog 2027</span>
               <span>inkl. OP-Kalkulation</span>
             </div>
           </div>
@@ -466,7 +466,7 @@ function FachbereichePage() {
         <div className="container" id="accordion">
           <Accordion items={specialties} />
           <p className="global-disclaimer">
-            Hinweis: Alle Werte basieren auf der Fallpauschalenverordnung 2026 (Anlage 1a).
+            Hinweis: Alle Werte basieren auf der Hybrid-DRG-Vergütungsvereinbarung 2027 (Anlage 2a mit Übernachtung, Anlage 2b ohne Übernachtung), gültig vom 1. Januar bis 31. Dezember 2027.
             Änderungen, Irrtümer und Übertragungsfehler vorbehalten. Die finale Abrechnung erfordert
             eine korrekte medizinische Kodierung (OPS/ICD).
           </p>
