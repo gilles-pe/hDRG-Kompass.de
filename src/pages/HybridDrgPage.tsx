@@ -5,17 +5,17 @@ import AiImageBadge from '../components/AiImageBadge'
 function HybridDrgPage() {
   useScrollReveal()
   const baseUrl = getBaseUrl()
-  const principleImage = `${baseUrl}hDRGPrinzip.jpg`
+  const principleImage = `${baseUrl}hDRGPrinzip.webp`
 
   return (
     <div className="page">
       <section className="section">
         <div className="container narrow">
-          <h1>Hybrid-DRG – Gleiche Vergütung für gleiche Leistung</h1>
+          <h1>Hybrid-DRG: gleiche Vergütung für gleiche Leistung</h1>
           <h2>Der Grundgedanke</h2>
           <p>
             Schluss mit der finanziellen Unterscheidung zwischen Klinik und Praxis: Hybrid-DRGs (hDRG)
-            garantieren für ausgewählte Eingriffe eine identische Vergütung – unabhängig davon, wo die
+            garantieren für ausgewählte Eingriffe eine identische Vergütung, unabhängig davon, wo die
             Leistung erbracht wird. Das Ziel nach § 115f SGB V ist klar: Ambulante Potenziale sollen
             konsequent gestärkt und Planungssicherheit geschaffen werden.
           </p>
@@ -29,7 +29,7 @@ function HybridDrgPage() {
               </p>
             </div>
             <div className="principle-image" data-reveal>
-              <img src={principleImage} alt="hDRG Prinzip" />
+              <img src={principleImage} alt="hDRG Prinzip" loading="lazy" decoding="async" />
               <AiImageBadge />
             </div>
           </div>
@@ -60,9 +60,11 @@ function HybridDrgPage() {
       </section>
 
       <section className="section">
+        <div className="container">
+          <h2 className="section-title">Was das für das Team bedeutet</h2>
+        </div>
         <div className="container grid-2" data-reveal-group>
           <div data-reveal>
-            <h2>Was das für das Team bedeutet</h2>
             <h3>Für Ärztinnen & Ärzte: Planungssicherheit</h3>
             <p>
               Der größte Vorteil ist der Wegfall der finanziellen Benachteiligung gegenüber Kliniken.
@@ -72,7 +74,6 @@ function HybridDrgPage() {
             </p>
           </div>
           <div data-reveal>
-            <h2>&nbsp;</h2>
             <h3>Für Praxisteam & MFA: Prozess-Exzellenz</h3>
             <p>
               Die Rolle der MFA wandelt sich zum Prozess-Manager. Da Materialkosten in der Pauschale
@@ -100,7 +101,7 @@ function HybridDrgPage() {
               target="_blank"
               rel="noreferrer"
             >
-              KBV – Hybrid-DRG
+              KBV: Hybrid-DRG
             </a>
             .
           </p>

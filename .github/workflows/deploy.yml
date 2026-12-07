@@ -38,8 +38,9 @@ jobs:
         run: |
           mkdir -p dist/.well-known
           echo "Contact: mailto:info@hdrg-kompass.de" > dist/.well-known/security.txt
-          echo "Canonical: https://www.hdrg-kompass.de" >> dist/.well-known/security.txt
-          echo "Expires: 2027-01-01T00:00:00.000Z" >> dist/.well-known/security.txt
+          echo "Canonical: https://www.hdrg-kompass.de/.well-known/security.txt" >> dist/.well-known/security.txt
+          # RFC 9116: Expires must lie in the future; renewed with every deploy, valid for one year.
+          echo "Expires: $(date -u -d '+1 year' +%Y-%m-%dT00:00:00.000Z)" >> dist/.well-known/security.txt
           echo "Preferred-Languages: de, en" >> dist/.well-known/security.txt
           echo "User-agent: *" > dist/robots.txt
           echo "Allow: /" >> dist/robots.txt
@@ -52,6 +53,11 @@ jobs:
               <loc>https://www.hdrg-kompass.de/</loc>
               <priority>1.0</priority>
             </url>
+            <url><loc>https://www.hdrg-kompass.de/hybrid-drg/</loc></url>
+            <url><loc>https://www.hdrg-kompass.de/praxis/</loc></url>
+            <url><loc>https://www.hdrg-kompass.de/kontakt/</loc></url>
+            <url><loc>https://www.hdrg-kompass.de/impressum/</loc></url>
+            <url><loc>https://www.hdrg-kompass.de/datenschutz/</loc></url>
           </urlset>
           EOF
           cat > dist/humans.txt << 'EOF'
