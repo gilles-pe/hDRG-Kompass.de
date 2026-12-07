@@ -25,11 +25,11 @@ function AnnouncementBanner() {
   if (!isVisible) return null
 
   return (
-    <div className="announce-banner" data-announce-banner>
+    <aside className="announce-banner" aria-label="Hinweis zur Studie" data-announce-banner>
       <div className="announce-banner__text">
         <span>
-          Deine Expertise hilft doppelt: Wir spenden an ein Kinderhospiz für jede Teilnahme an unserer
-          Studie zur HDRG-Vorbereitung in Praxen.
+          Ihre Erfahrung hilft doppelt: Für jede Teilnahme an unserer Studie zur
+          Hybrid-DRG-Vorbereitung in Praxen spenden wir an ein Kinderhospiz.
         </span>
         <a
           className="announce-banner__cta"
@@ -37,7 +37,7 @@ function AnnouncementBanner() {
           target="_blank"
           rel="noreferrer"
         >
-          Jetzt teilnehmen
+          An der Studie teilnehmen
         </a>
       </div>
       <button
@@ -51,7 +51,7 @@ function AnnouncementBanner() {
       >
         &times;
       </button>
-    </div>
+    </aside>
   )
 }
 

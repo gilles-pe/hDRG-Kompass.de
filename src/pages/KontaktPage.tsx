@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 
 type ContactFormData = {
   fullName: string
@@ -340,12 +340,6 @@ function KontaktPage() {
               Nachricht senden
             </button>
           </form>
-          <div className="partner-access-link">
-            <Link to="/customer-access">Customer Access</Link>
-          </div>
-          <div className="partner-access-link">
-            <Link to="/partner-access">Partner Access</Link>
-          </div>
         </div>
       </section>
     </div>

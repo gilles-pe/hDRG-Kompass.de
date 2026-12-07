@@ -19,7 +19,7 @@ function HomePage() {
   useScrollReveal()
   const baseUrl = getBaseUrl()
   const logoUrl = `${baseUrl}hdrg_kompass.svg`
-  const heroImageUrl = `${baseUrl}Ambulantes%20OP%20Zentrum%20Hero%20Pic.jpg`
+  const heroImageUrl = `${baseUrl}Ambulantes-OP-Zentrum-Hero-Pic.webp`
   return (
     <div className="page home-page">
       <section className="hero">
@@ -40,12 +40,13 @@ function HomePage() {
                 </div>
                 <h1>Hybrid-DRG verständlich für Praxen</h1>
                 <p className="hero-lead">
-                  Ambulantisierung verändert Versorgungsstrukturen. hDRG-Kompass.de bietet Fakten,
-                  Praxisperspektive und eine klare Orientierungshilfe.
+                  Welche Eingriffe Sie als Hybrid-DRG abrechnen können, was sie pro Fall bringen und
+                  was Ihre Praxis dafür braucht. Mit Katalog, Pauschalen und Rechner für jeden
+                  Fachbereich.
                 </p>
                 <div className="home-hero-highlights">
-                  <span>103 Hybrid-DRG Codes ab 2026</span>
-                  <span>ca. 2 Mio. Eingriffe bis 2030 ambulant</span>
+                  <span>69 Hybrid-DRGs, 904 OPS-Kodes (2026)</span>
+                  <span>Gleiche Pauschale in Klinik und Praxis</span>
                 </div>
                 <div className="hero-actions">
                   <Link className="button primary" to="/fachbereiche">
@@ -61,7 +62,7 @@ function HomePage() {
                 <h2>Ihre Chancen im Überblick</h2>
                 <ul className="home-hero-panel-list">
                   <li>
-                    <strong>Umsatzhebel:</strong> planbare hDRG-Pauschalen pro Fall
+                    <strong>Vergütung:</strong> feste hDRG-Pauschale pro Fall
                   </li>
                   <li>
                     <strong>Wachstum:</strong> steigendes ambulantes OP-Volumen
@@ -115,12 +116,11 @@ function HomePage() {
           <div data-reveal>
             <h2>Warum Hybrid-DRG jetzt relevant ist</h2>
             <p>
-              Die Krankenhausreform und die neuen hDRG-Pauschalen verlagern bis 2030 rund 2 Millionen
-              Eingriffe in den ambulanten Bereich. Mit bereits 103 Hybrid-DRG-Codes (ab 2026) entsteht für
-              Praxen damit eine echte Wachstumschance: mehr Fälle, mehr Umsatzpotenzial und die Möglichkeit,
-              sich als leistungsstarker Versorger klar zu positionieren. Damit dieses Volumen im Alltag
-              profitabel umgesetzt wird, braucht das Team gezielte Unterstützung bei Prozessen,
-              Materialmanagement und OP-Organisation.
+              Seit 2024 werden ausgewählte Eingriffe gleich vergütet, egal ob sie im Krankenhaus oder in
+              der Praxis stattfinden. 2026 umfasst der Katalog 69 Hybrid-DRGs mit 904 OPS-Kodes. Die
+              Pauschale ist fest und deckt auch die Sachkosten. Ob sich das für eine Praxis rechnet,
+              hängt deshalb weniger am Preis als an den eigenen Abläufen: OP-Sets, Lager,
+              Dokumentation.
             </p>
           </div>
           <div className="card" data-reveal>
@@ -145,7 +145,7 @@ function HomePage() {
           </div>
           <div className="info-tile" data-reveal>
             <h3>Fachbereiche</h3>
-            <p>12 Fachbereiche mit hDRG-Eingriffen, Pauschalen und Checklisten.</p>
+            <p>9 Fachbereiche mit hDRG-Eingriffen, Pauschalen und Checklisten.</p>
           </div>
         </div>
       </section>
