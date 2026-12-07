@@ -43,10 +43,6 @@ const PAGE_META: Record<string, PageMeta> = {
     title: `Datenschutz | ${SITE_NAME}`,
     description: 'Datenschutzerklärung von hDRG-Kompass.de.',
   },
-  '/partner-access': {
-    title: `Partner | ${SITE_NAME}`,
-    description: 'Informationen für Partner von hDRG-Kompass.de.',
-  },
   '/customer-access': {
     title: `Praxisorganisation mit Sanoom | ${SITE_NAME}`,
     description: 'Angebot der Sanoom GmbH, Betreiber von hDRG-Kompass.de, zur Organisation ambulanter Eingriffe.',

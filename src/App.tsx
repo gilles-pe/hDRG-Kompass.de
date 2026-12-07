@@ -10,7 +10,6 @@ const HybridDrgWandelPage = lazy(() => import('./pages/HybridDrgWandelPage'))
 const PraxisPage = lazy(() => import('./pages/PraxisPage'))
 const FachbereichePage = lazy(() => import('./pages/FachbereichePage'))
 const KontaktPage = lazy(() => import('./pages/KontaktPage'))
-const PartnerAccessPage = lazy(() => import('./pages/PartnerAccessPage'))
 const CustomerAccessPage = lazy(() => import('./pages/CustomerAccessPage'))
 const ImpressumPage = lazy(() => import('./pages/ImpressumPage'))
 const DatenschutzPage = lazy(() => import('./pages/DatenschutzPage'))
@@ -43,7 +42,6 @@ const router = createBrowserRouter([
       { path: 'praxis', element: withSuspense(<PraxisPage />) },
       { path: 'fachbereiche', element: withSuspense(<FachbereichePage />) },
       { path: 'kontakt', element: withSuspense(<KontaktPage />) },
-      { path: 'partner-access', element: withSuspense(<PartnerAccessPage />) },
       { path: 'customer-access', element: withSuspense(<CustomerAccessPage />) },
       { path: 'impressum', element: withSuspense(<ImpressumPage />) },
       { path: 'datenschutz', element: withSuspense(<DatenschutzPage />) },

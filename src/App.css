@@ -2022,13 +2022,11 @@
   color: #eaf5fb;
 }
 
-
 .partner-hero .hero-lead {
   color: rgba(255, 255, 255, 0.82);
   font-size: 1.2rem;
   line-height: 1.7;
 }
-
 
 .partner-hero h1 {
   font-size: clamp(2.2rem, 4vw, 3.4rem);
@@ -2452,66 +2450,6 @@
   gap: 1rem;
 }
 
-.partner-access-link {
-  margin-top: 0.7rem;
-  text-align: center;
-}
-
-.form + .partner-access-link {
-  margin-top: 2.2rem;
-}
-
-.partner-access-link a {
-  font-weight: 600;
-  color: var(--primary);
-}
-
-.partner-access-page .partner-hero {
-  min-height: 440px;
-  padding: 2.8rem 0 3rem;
-}
-
-.partner-access-page .partner-hero-media {
-  background-size: cover;
-  background-position: right center;
-  filter: saturate(1.03) contrast(1.02);
-}
-
-.partner-access-page .partner-hero-overlay {
-  background: linear-gradient(
-    108deg,
-    rgba(5, 14, 30, 0.95) 0%,
-    rgba(5, 14, 30, 0.82) 35%,
-    rgba(14, 42, 87, 0.54) 72%,
-    rgba(34, 184, 176, 0.28) 100%
-  );
-}
-
-.partner-access-page .partner-hero-content {
-  max-width: 860px;
-  gap: 0.7rem;
-}
-
-.partner-access-page .partner-hero .eyebrow {
-  margin-bottom: 0.2rem;
-}
-
-.partner-access-page .partner-hero h1 {
-  margin-top: 0.1rem;
-}
-
-.partner-access-page .partner-hero .partner-hero-market {
-  color: #5ce0d8;
-}
-
-.partner-access-page .partner-hero .partner-hero-hybrid {
-  color: #eaf5fb;
-}
-
-.partner-access-page .partner-hero .hero-lead {
-  color: rgba(255, 255, 255, 0.86);
-}
-
 .customer-access-page .partner-hero {
   min-height: 500px;
   padding: 3.2rem 0 3.4rem;
@@ -2825,14 +2763,6 @@
 }
 
 @media (max-width: 900px) {
-  .partner-access-page .partner-hero {
-    min-height: 0;
-    padding: 2.4rem 0 2.4rem;
-  }
-
-  .partner-access-page .partner-hero-media {
-    background-position: center;
-  }
 
   .customer-access-page .partner-hero {
     min-height: 0;
