@@ -16,6 +16,11 @@ const PAGE_META: Record<string, PageMeta> = {
     description:
       'Wie die Hybrid-DRG nach § 115f SGB V funktioniert: gleiche Pauschale in Klinik und Praxis, Sachkosten inklusive, Katalog und aktueller Stand.',
   },
+  '/hybrid-drg-2027': {
+    title: `Hybrid-DRG 2027 und 2028: Was sich für Praxen ändert | ${SITE_NAME}`,
+    description:
+      'Ab 2027 eigene Pauschalen ohne Übernachtung, ab 2028 entfällt die Hybrid-DRG. Alle 90 Kürzel, Zeitplan und Prüfliste für Praxen und MVZ.',
+  },
   '/praxis': {
     title: `Umsatzrechner für Praxen | ${SITE_NAME}`,
     description:
