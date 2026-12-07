@@ -62,7 +62,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'kardiologie',
     title: 'Kardiologie (PCI & Schrittmacher)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -99,7 +99,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'orthopaedie',
     title: 'Orthopädie & Sportmedizin (Knie, Schulter, Hand & Fuß)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -139,7 +139,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'viszeralchirurgie',
     title: 'Viszeralchirurgie (Hernien & Galle)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -176,7 +176,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'urologie',
     title: 'Urologie (TUR-P & Harnstein)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -213,7 +213,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gefaesschirurgie',
     title: 'Gefäßchirurgie (Varizen)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -250,7 +250,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gynaekologie',
     title: 'Gynäkologie (LASH & Mamma)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -287,7 +287,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'hno',
     title: 'HNO (Septum/NNH & Radiofrequenz)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -324,7 +324,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'proktologie',
     title: 'Proktologie (Fisteln & Rekonstruktion)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -361,7 +361,7 @@ const specialties: AccordionItem[] = [
   {
     id: 'gastroenterologie',
     title: 'Gastroenterologie (ERCP & Koloskopie)',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
@@ -401,11 +401,11 @@ if (proceduresBySection.weitere.length) {
   specialties.push({
     id: 'weitere',
     title: 'Weitere Fachbereiche',
-    subtitle: 'Hybrid-DRG-Katalog 2025/2026',
+    subtitle: 'Hybrid-DRG-Katalog 2027',
     content: (
       <div className="accordion-content">
         <p>
-          Weitere Hybrid-DRG-Codes aus dem Katalog 2025/2026, die nicht eindeutig einem der
+          Weitere Hybrid-DRG-Codes aus dem Katalog 2027, die nicht eindeutig einem der
           Hauptfachbereiche zugeordnet werden konnten.
         </p>
         <HybridDrgCalculator
@@ -445,7 +445,7 @@ function FachbereichePage() {
             </p>
             <div className="fach-hero-meta">
               <span>12 Fachbereiche</span>
-              <span>hDRG-Katalog 2025/2026</span>
+              <span>hDRG-Katalog 2027</span>
               <span>inkl. OP-Kalkulation</span>
             </div>
           </div>
@@ -466,7 +466,7 @@ function FachbereichePage() {
         <div className="container" id="accordion">
           <Accordion items={specialties} />
           <p className="global-disclaimer">
-            Hinweis: Alle Werte basieren auf der Fallpauschalenverordnung 2026 (Anlage 1a).
+            Hinweis: Alle Werte basieren auf der Hybrid-DRG-Vergütungsvereinbarung 2027 (Anlage 2a mit Übernachtung, Anlage 2b ohne Übernachtung), gültig vom 1. Januar bis 31. Dezember 2027.
             Änderungen, Irrtümer und Übertragungsfehler vorbehalten. Die finale Abrechnung erfordert
             eine korrekte medizinische Kodierung (OPS/ICD).
           </p>

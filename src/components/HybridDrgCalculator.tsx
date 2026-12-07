@@ -13,8 +13,23 @@ type HybridDrgCalculatorProps = {
 }
 
 const FORMULA_TEXT = 'OPs/Woche × Wochen/Jahr × Basis-Erlös pro Fall'
+
+type StayMode = 'same_day' | 'overnight'
+
+const STAY_MODE_LABELS: Record<StayMode, string> = {
+  same_day: 'Ohne Übernachtung (Aufnahme und Entlassung am selben Tag)',
+  overnight: 'Mit Übernachtung',
+}
+
+function getCasePrice(procedure: HybridDrgProcedure, stayMode: StayMode) {
+  return stayMode === 'same_day' ? procedure.same_day_price : procedure.base_price
+}
+
+function getCaseCode(procedure: HybridDrgProcedure, stayMode: StayMode) {
+  return stayMode === 'same_day' ? procedure.same_day_id : procedure.id
+}
 const BASE_DISCLAIMER_TEXT =
-  'Basis-Erlös (Stand 2026) als Orientierungswert. Der tatsächlich erzielbare Erlös variiert in Abhängigkeit von Schweregrad (CC), Patientenalter, Begleiterkrankungen sowie möglicher Hybrid-DRG-Zuordnung und Abrechnungsbesonderheiten. Abweichungen und Abrechnungsfehler sind möglich.'
+  'Basis-Erlös (Stand 2027, Hybrid-DRG-Vergütungsvereinbarung 2027) als Orientierungswert. Der tatsächlich erzielbare Erlös variiert in Abhängigkeit von Schweregrad (CC), Patientenalter, Begleiterkrankungen sowie möglicher Hybrid-DRG-Zuordnung und Abrechnungsbesonderheiten. Abweichungen und Abrechnungsfehler sind möglich.'
 
 function sanitizeIdentifier(value: string) {
   return value
@@ -35,6 +50,7 @@ function HybridDrgCalculator({
   const [selectedKey, setSelectedKey] = useState(
     procedures[0] ? `${procedures[0].year}-${procedures[0].id}` : ''
   )
+  const [stayMode, setStayMode] = useState<StayMode>('same_day')
   const [opsPerWeek, setOpsPerWeek] = useState(defaultOpsPerWeek)
   const [weeksPerYear, setWeeksPerYear] = useState(defaultWeeksPerYear)
 
@@ -52,7 +68,7 @@ function HybridDrgCalculator({
   if (!procedures.length || !selectedProcedure) {
     return (
       <div className="hybrid-calc">
-        <h4 className="hybrid-calc-title">Hybrid-DRG-Rechner 2025/2026</h4>
+        <h4 className="hybrid-calc-title">Hybrid-DRG-Rechner 2027</h4>
         <div className="hybrid-calc-empty">
           Für diesen Fachbereich liegen aktuell keine Hybrid-DRG-Codes vor.
         </div>
@@ -61,18 +77,20 @@ function HybridDrgCalculator({
   }
 
   const annualCases = opsPerWeek * weeksPerYear
-  const totalRevenue = selectedProcedure.base_price * annualCases
+  const casePrice = getCasePrice(selectedProcedure, stayMode)
+  const caseCode = getCaseCode(selectedProcedure, stayMode)
+  const totalRevenue = casePrice * annualCases
   const restrictions = selectedProcedure.restrictions?.trim() || 'laut Katalog prüfen'
   const description = selectedProcedure.description?.trim()
   const sanitizedCalculatorId = sanitizeIdentifier(calculatorId || reactId) || 'hybrid-calc'
   const printTargetId = `hybrid-calc-${sanitizedCalculatorId}`
-  const calculatorName = calculatorLabel?.trim() || 'Hybrid-DRG-Rechner 2025/2026'
+  const calculatorName = calculatorLabel?.trim() || 'Hybrid-DRG-Rechner 2027'
   const pageLevelUrl = buildPageLevelUrl() || 'nicht verfügbar'
 
   return (
     <div className="hybrid-calc" id={printTargetId}>
       <div className="hybrid-calc-head">
-        <h4 className="hybrid-calc-title">Hybrid-DRG-Rechner 2025/2026</h4>
+        <h4 className="hybrid-calc-title">Hybrid-DRG-Rechner 2027</h4>
         <CalculatorShareActions
           printTargetId={printTargetId}
           buildMailPayload={() => {
@@ -87,7 +105,8 @@ function HybridDrgCalculator({
               `- Zeitpunkt: ${dateTimeFormatter.format(new Date())}`,
               '',
               'EINGRIFF',
-              `- ${selectedProcedure.year} · ${selectedProcedure.id} – ${selectedProcedure.title}`,
+              `- ${selectedProcedure.year} · ${caseCode} – ${selectedProcedure.title}`,
+              `- Abrechnung: ${STAY_MODE_LABELS[stayMode]}`,
               `- Beschreibung: ${description || 'keine Zusatzbeschreibung'}`,
               `- Voraussetzungen: ${restrictions}`,
               '',
@@ -95,7 +114,7 @@ function HybridDrgCalculator({
               `- OPs pro Woche: ${opsPerWeek}`,
               `- Wochen pro Jahr: ${weeksPerYear}`,
               `- Fälle pro Jahr: ${annualCases}`,
-              `- Basis-Erlös pro Fall: ${formatCurrency(selectedProcedure.base_price)}`,
+              `- Basis-Erlös pro Fall: ${formatCurrency(casePrice)}`,
               `- Gesamtbetrag pro Jahr: ${formatCurrency(totalRevenue)}`,
               `- Formel: ${FORMULA_TEXT}`,
               '',
@@ -125,11 +144,21 @@ function HybridDrgCalculator({
                 key={`${procedure.year}-${procedure.id}`}
                 value={`${procedure.year}-${procedure.id}`}
               >
-                {`${procedure.year} · ${procedure.id} – ${procedure.title} – ${formatCurrency(
-                  procedure.base_price
+                {`${procedure.id} – ${procedure.title} – ${formatCurrency(
+                  getCasePrice(procedure, stayMode)
                 )}`}
               </option>
             ))}
+          </select>
+        </label>
+        <label className="field hybrid-calc-select">
+          <span>Aufenthalt</span>
+          <select
+            value={stayMode}
+            onChange={(event) => setStayMode(event.target.value as StayMode)}
+          >
+            <option value="same_day">{STAY_MODE_LABELS.same_day}</option>
+            <option value="overnight">{STAY_MODE_LABELS.overnight}</option>
           </select>
         </label>
         <label className="slider-field">
@@ -173,7 +202,10 @@ function HybridDrgCalculator({
       <div className="result-card">
         <div className="result-header">
           <div>
-            <div className="procedure-code">{selectedProcedure.id}</div>
+            <div className="procedure-code">
+              {caseCode}
+              {stayMode === 'same_day' ? ` (zu ${selectedProcedure.id})` : null}
+            </div>
             <h4>{selectedProcedure.title}</h4>
             {description ? <p className="procedure-description">{description}</p> : null}
           </div>
@@ -195,7 +227,7 @@ function HybridDrgCalculator({
           <div className="price-card">
             <span className="price-label">Basis-Erlös pro Fall</span>
             <div className="price-value price-value--secondary">
-              {formatCurrency(selectedProcedure.base_price)}
+              {formatCurrency(casePrice)}
             </div>
           </div>
         </div>
