@@ -39,11 +39,10 @@ function HomePage() {
                   <img className="hero-logo" src={logoUrl} alt="hDRG-Kompass Logo" />
                   <p className="eyebrow">Leitfaden für Praxen und MVZ</p>
                 </div>
-                <h1>Hybrid-DRG verständlich für Praxen</h1>
+                <h1>Hybrid-DRG für Praxen und MVZ</h1>
                 <p className="hero-lead">
                   Welche Eingriffe Sie als Hybrid-DRG abrechnen können, was sie pro Fall bringen und
-                  was Ihre Praxis dafür braucht. Mit Katalog, Pauschalen und Rechner für jeden
-                  Fachbereich.
+                  was Ihre Praxis dafür braucht. Katalog, Pauschalen und Rechner nach Fachbereich.
                 </p>
                 <div className="home-hero-highlights">
                   <span>90 Hybrid-DRGs, 904 OPS-Kodes (2027)</span>
@@ -66,21 +65,23 @@ function HomePage() {
                 blur={10}
                 optics={{ tintColor: '#0e2a57' }}
               >
-                <p className="home-hero-panel-eyebrow">Ambulantes OP Zentrum</p>
-                <h2>Ihre Chancen im Überblick</h2>
+                <p className="home-hero-panel-eyebrow">Stand Dezember 2026</p>
+                <h2>Das gilt 2027</h2>
                 <ul className="home-hero-panel-list">
                   <li>
-                    <strong>Vergütung:</strong> feste hDRG-Pauschale pro Fall
+                    <strong>Pauschale:</strong> ein fester Betrag pro Fall, Sachkosten inklusive
                   </li>
                   <li>
-                    <strong>Wachstum:</strong> steigendes ambulantes OP-Volumen
+                    <strong>Ohne Übernachtung:</strong> eigene, niedrigere Pauschale, im Median 69
+                    Prozent
                   </li>
                   <li>
-                    <strong>Positionierung:</strong> Sichtbarkeit in der Region
+                    <strong>Ab 2028:</strong> Hybrid-DRG entfällt, Praxen rechnen wieder über EBM und
+                    AOP-Katalog ab
                   </li>
                 </ul>
-                <Link className="home-hero-panel-link" to="/fachbereiche">
-                  Zu den Fachbereichen
+                <Link className="home-hero-panel-link" to="/hybrid-drg-2027">
+                  2027 und 2028 im Detail
                 </Link>
               </GlassCard>
             </div>
@@ -91,10 +92,10 @@ function HomePage() {
       <section className="section quick-select">
         <div className="container">
           <div className="section-header">
-            <p className="eyebrow">Schnellwahl</p>
-            <h2>Fachbereiche sofort auswählen</h2>
+            <p className="eyebrow">Fachbereiche</p>
+            <h2>Eingriffe nach Fachbereich</h2>
             <p className="muted">
-              Direkt zu den passenden Fachbereichen mit hDRG-Eingriffen, Pauschalen und Checklisten.
+              Je Fachbereich die Hybrid-DRG-Eingriffe, ihre Pauschalen und die übliche Ausstattung.
             </p>
           </div>
           <div className="quick-list" data-reveal-group>
@@ -122,7 +123,7 @@ function HomePage() {
       <section className="section">
         <div className="container split" data-reveal-group>
           <div data-reveal>
-            <h2>Warum Hybrid-DRG jetzt relevant ist</h2>
+            <h2>Gleiche Pauschale in Klinik und Praxis, bis Ende 2027</h2>
             <p>
               Seit 2024 werden ausgewählte Eingriffe gleich vergütet, egal ob sie im Krankenhaus oder in
               der Praxis stattfinden. 2027 umfasst der Katalog 90 Hybrid-DRGs mit 904 OPS-Kodes,
@@ -133,8 +134,11 @@ function HomePage() {
             </p>
           </div>
           <div className="card" data-reveal>
-            <h3>Was Sie hier finden</h3>
-            <p>Übersichtliche Fakten, Fachbereiche, Patientenvorteile und praktische Checklisten.</p>
+            <h3>Das Prinzip</h3>
+            <p>
+              Was in der Pauschale steckt, welcher Katalog gilt und was das für Ärztinnen, Ärzte und
+              MFA bedeutet.
+            </p>
             <Link className="text-link" to="/hybrid-drg">
               Hybrid-DRG erklärt
             </Link>
@@ -145,16 +149,19 @@ function HomePage() {
       <section className="section muted">
         <div className="container grid-3" data-reveal-group>
           <div className="info-tile" data-reveal>
-            <h3>Praxis-Perspektive</h3>
-            <p>Wie sich hDRG auf Organisation, Ressourcen und Abläufe auswirkt.</p>
+            <h3>Für die Praxis</h3>
+            <p>
+              Die Sachkosten stecken in der Pauschale. OP-Sets, Lager und Einkauf entscheiden deshalb
+              mit, ob sich ein Eingriff trägt.
+            </p>
           </div>
           <div className="info-tile" data-reveal>
-            <h3>Patientenvorteile</h3>
-            <p>Weniger Klinikaufenthalt, planbare Abläufe, vertraute Versorgung.</p>
+            <h3>Für Patienten</h3>
+            <p>Kein Klinikaufenthalt, ein fester OP-Termin und die Praxis, die man schon kennt.</p>
           </div>
           <div className="info-tile" data-reveal>
             <h3>Fachbereiche</h3>
-            <p>9 Fachbereiche mit hDRG-Eingriffen, Pauschalen und Checklisten.</p>
+            <p>9 Fachbereiche mit Eingriffen, Pauschalen 2027, Ausstattung und Rechner.</p>
           </div>
         </div>
       </section>

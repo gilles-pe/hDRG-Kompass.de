@@ -28,8 +28,8 @@ function AnnouncementBanner() {
     <aside className="announce-banner" aria-label="Hinweis zur Studie" data-announce-banner>
       <div className="announce-banner__text">
         <span>
-          Ihre Erfahrung hilft doppelt: Für jede Teilnahme an unserer Studie zur
-          Hybrid-DRG-Vorbereitung in Praxen spenden wir an ein Kinderhospiz.
+          Wir befragen Praxen, wie sie sich auf die Hybrid-DRG vorbereiten. Für jede Teilnahme
+          spenden wir an ein Kinderhospiz.
         </span>
         <a
           className="announce-banner__cta"

@@ -2,17 +2,17 @@ import RevenueCalculator from '../components/RevenueCalculator'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
 const patientBenefits = [
-  'Vertraute Versorgung und persönlicher Kontakt',
-  'Kürzere Wege, weniger Wartezeit',
-  'Ruhigeres Umfeld ohne Klinikbetrieb',
-  'Schnelle Rückkehr in den Alltag',
+  'Behandlung in der Praxis, die man schon kennt',
+  'Kürzere Wege und weniger Wartezeit',
+  'Kein Klinikbetrieb drumherum',
+  'Meist am selben Tag wieder zu Hause',
 ]
 
 const requirements = [
-  'Planbare OP-Prozesse und klare Zuständigkeiten',
-  'Verlässliche Material- und Logistikkette',
-  'Standardisierte Abläufe für MFA und Team',
-  'Transparente Kostenstruktur bei Verbrauchsmaterialien',
+  'Feste OP-Tage und klare Zuständigkeiten',
+  'Material, das am OP-Tag da ist, und ein zweiter Lieferant für kritische Artikel',
+  'Einheitliche Abläufe für MFA und Team, schriftlich festgehalten',
+  'Die Sachkosten je Eingriff kennen, nicht nur den Gesamteinkauf',
 ]
 
 function PraxisPage() {
@@ -28,7 +28,7 @@ function PraxisPage() {
       <section className="section muted">
         <div className="container grid-2" data-reveal-group>
           <div data-reveal>
-            <h2>Patientenvorteile im ambulanten Setting</h2>
+            <h2>Für Patientinnen und Patienten</h2>
             <ul className="list">
               {patientBenefits.map((benefit) => (
                 <li key={benefit}>{benefit}</li>
@@ -36,7 +36,7 @@ function PraxisPage() {
             </ul>
           </div>
           <div data-reveal>
-            <h2>Was Praxen benötigen</h2>
+            <h2>Voraussetzungen in der Praxis</h2>
             <ul className="list">
               {requirements.map((item) => (
                 <li key={item}>{item}</li>

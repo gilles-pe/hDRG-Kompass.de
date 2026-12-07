@@ -4,7 +4,7 @@ function DatenschutzPage() {
       <section className="section">
         <div className="container narrow">
           <h1>Datenschutzerklärung</h1>
-          <p className="legal-meta">Sanoom GmbH — gültig für sanoom.de und hdrg-kompass.de</p>
+          <p className="legal-meta">Sanoom GmbH, gültig für sanoom.de und hdrg-kompass.de</p>
           <p className="legal-meta">Stand: 08/2026</p>
 
           <nav className="legal-toc" aria-label="Inhaltsverzeichnis">
@@ -68,19 +68,19 @@ function DatenschutzPage() {
           <p>Wir verarbeiten personenbezogene Daten nur auf einer der folgenden Grundlagen:</p>
           <ul className="list">
             <li>
-              Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO — etwa bei der Teilnahme an unseren
+              Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO, etwa bei der Teilnahme an unseren
               Umfragen und Interviews.
             </li>
             <li>
-              Vertragserfüllung oder vorvertragliche Maßnahmen nach Art. 6 Abs. 1 lit. b DSGVO —
+              Vertragserfüllung oder vorvertragliche Maßnahmen nach Art. 6 Abs. 1 lit. b DSGVO,
               etwa bei der Anbahnung und Abwicklung von Geschäftsbeziehungen.
             </li>
             <li>
-              Rechtliche Verpflichtung nach Art. 6 Abs. 1 lit. c DSGVO — etwa bei handels- und
+              Rechtliche Verpflichtung nach Art. 6 Abs. 1 lit. c DSGVO, etwa bei handels- und
               steuerrechtlichen Aufbewahrungspflichten.
             </li>
             <li>
-              Berechtigte Interessen nach Art. 6 Abs. 1 lit. f DSGVO — etwa beim technisch sicheren
+              Berechtigte Interessen nach Art. 6 Abs. 1 lit. f DSGVO, etwa beim technisch sicheren
               Betrieb unserer Websites und bei der Kontaktpflege im geschäftlichen Verkehr.
             </li>
             <li>Für Bewerbungsverfahren zusätzlich § 26 Abs. 1 BDSG.</li>
@@ -90,7 +90,7 @@ function DatenschutzPage() {
           <p>
             Wir geben personenbezogene Daten nur weiter, soweit dies zur Erfüllung des jeweiligen
             Zwecks erforderlich ist oder Sie eingewilligt haben. Dienstleister, die Daten in unserem
-            Auftrag verarbeiten — etwa für Hosting, Umfragebetrieb oder Transkription — sind
+            Auftrag verarbeiten (etwa für Hosting, Umfragebetrieb oder Transkription), sind
             vertraglich nach Art. 28 DSGVO gebunden und dürfen die Daten ausschließlich nach unserer
             Weisung verwenden. Eine Weitergabe zu Werbezwecken an Dritte findet nicht statt.
           </p>
@@ -182,8 +182,8 @@ function DatenschutzPage() {
           <h2 id="abschnitt-6">6. Kontaktaufnahme</h2>
           <p>
             Wenn Sie uns per E-Mail, Telefon oder über ein Formular kontaktieren, verarbeiten wir
-            die von Ihnen übermittelten Daten — Name, Kontaktdaten, Inhalt der Anfrage und
-            gegebenenfalls Angaben zu Ihrer Einrichtung — zur Bearbeitung Ihres Anliegens.
+            die von Ihnen übermittelten Daten (Name, Kontaktdaten, Inhalt der Anfrage und
+            gegebenenfalls Angaben zu Ihrer Einrichtung) zur Bearbeitung Ihres Anliegens.
           </p>
           <p>
             Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, sofern die Anfrage auf den Abschluss
@@ -212,8 +212,8 @@ function DatenschutzPage() {
 
           <h3>7.1 Online-Umfrage</h3>
           <p>
-            Verarbeitet werden Ihre Antworten auf die gestellten Fragen sowie — soweit Sie diese
-            angeben — Ihre E-Mail-Adresse, Ihr Name, Ihre Telefonnummer, die ersten drei Stellen
+            Verarbeitet werden Ihre Antworten auf die gestellten Fragen sowie, soweit Sie diese
+            angeben, Ihre E-Mail-Adresse, Ihr Name, Ihre Telefonnummer, die ersten drei Stellen
             Ihrer Postleitzahl und Angaben zu Ihrer Einrichtung.
           </p>
           <p>
@@ -241,7 +241,7 @@ function DatenschutzPage() {
           <p>
             Ergänzend führen wir persönliche Gespräche von etwa 30 bis 45 Minuten Dauer,
             telefonisch, per Videokonferenz oder vor Ort. Verarbeitet werden Ihre Angaben aus dem
-            Gespräch, Ihre Kontakt- und Einrichtungsdaten sowie — nach ausdrücklicher Einwilligung —
+            Gespräch, Ihre Kontakt- und Einrichtungsdaten sowie, nach ausdrücklicher Einwilligung,
             eine Audioaufzeichnung und die daraus erstellte Verschriftlichung.
           </p>
           <p>
@@ -300,8 +300,8 @@ function DatenschutzPage() {
 
           <h2 id="abschnitt-9">9. Bewerbungen</h2>
           <p>
-            Wenn Sie sich bei uns bewerben, verarbeiten wir die von Ihnen übermittelten Daten —
-            Kontaktdaten, Lebenslauf, Zeugnisse, Anschreiben und weitere Angaben — ausschließlich
+            Wenn Sie sich bei uns bewerben, verarbeiten wir die von Ihnen übermittelten Daten
+            (Kontaktdaten, Lebenslauf, Zeugnisse, Anschreiben und weitere Angaben) ausschließlich
             zur Durchführung des Bewerbungsverfahrens.
           </p>
           <p>

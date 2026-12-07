@@ -203,7 +203,7 @@ function KontaktPage() {
         <div className="container narrow">
           <h1>Kontakt</h1>
           <p>
-            Sie haben Fragen zu Hybrid-DRG oder möchten Inhalte ergänzen? Schreiben Sie uns gerne.
+            Sie haben eine Frage zur Hybrid-DRG, einen Fehler gefunden oder vermissen ein Thema? Schreiben Sie uns.
           </p>
           <form className="form" id="kontakt-form" ref={formRef} onSubmit={handleSubmit} noValidate>
             {submitStatus.type !== 'idle' ? (
