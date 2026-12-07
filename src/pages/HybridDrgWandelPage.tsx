@@ -83,6 +83,10 @@ const sources = [
     href: 'https://www.kbv.de/documents/infothek/rechtsquellen/weitere-vertraege/praxen/ambulantes-operieren/hybrid-drg-verguetungsvereinbarung-2027.pdf',
   },
   {
+    label: 'WIdO: Hybrid-DRGs im Fokus, e-Paper 15, September 2026 (PDF)',
+    href: 'https://www.wido.de/fileadmin/Dateien/Dokumente/Publikationen_Produkte/e-paper/wido_ges_e-paper15_hybrid-drgs_09_2026.pdf',
+  },
+  {
     label: 'DGVS: Informationen zur Abschaffung der Hybrid-DRG und zu den Kurzzeitfallpauschalen',
     href: 'https://www.dgvs.de/aus-dem-fach/gesundheitspolitik/strukturreform/informationen-zur-abschaffung-der-hybrid-drg/',
   },
@@ -262,6 +266,39 @@ function HybridDrgWandelPage() {
       </section>
 
       <section className="section">
+        <div className="container narrow">
+          <h2>Anmerkung: Ein Ende über die Notfallreform</h2>
+          <p>
+            Das Aus der Hybrid-DRG kam nicht über eine eigene Reform der ambulanten Versorgung. Die
+            Koalitionsfraktionen haben es als Änderungsantrag zum GKV-Beitragssatzstabilisierungsgesetz
+            eingebracht, beschlossen wurde es zusammen mit dem Gesetz zur Reform der
+            Notfallversorgung. Zwischen der Anhörung im Gesundheitsausschuss Anfang Oktober und dem
+            Beschluss im Bundestag am 15. Oktober 2026 lag gut eine Woche. Eine breite fachliche
+            Debatte über die Zukunft der sektorengleichen Vergütung hat es in dieser Zeit nicht
+            gegeben.
+          </p>
+          <p>
+            Dabei zeigen die Zahlen, dass sich etwas bewegt hat. Nach einer Auswertung des WIdO
+            wurden 2025 rund 1,35 Millionen Fälle aus dem Hybrid-DRG-Warenkorb abgerechnet, 17
+            Prozent mehr als im Vorjahr. In den Praxen stieg die Zahl von 219.200 auf 362.700 Fälle,
+            ein Plus von 65 Prozent, in den Kliniken um 6 Prozent. Die Krankenkassen lesen das als
+            Mengenausweitung: Die Ausgaben im Warenkorb stiegen um 360 Millionen Euro, knapp zwei
+            Drittel davon im vertragsärztlichen Bereich. Man kann dieselben Zahlen auch als das
+            lesen, wofür die Hybrid-DRG gedacht war: Eingriffe wandern aus dem Krankenhaus in die
+            Praxis.
+          </p>
+          <p>
+            Bleibt die Frage nach den Anreizen. Die Hybrid-DRG hat die Vergütung vom Ort und vom Bett
+            entkoppelt. Die Kurzzeitfallpauschalen ab 2028 knüpfen sie wieder an den
+            Krankenhausaufenthalt. Ob Eingriffe trotzdem ambulant bleiben, hängt davon ab, wie EBM
+            und AOP-Katalog weiterentwickelt werden. Für Praxen und Kliniken, die in OP-Kapazität,
+            Personal und Abläufe investiert haben, bleibt nach knapp drei Jahren vor allem ein
+            Verlust an Planungssicherheit.
+          </p>
+        </div>
+      </section>
+
+      <section className="section muted">
         <div className="container">
           <div className="section-header">
             <h2>Zeitplan</h2>
@@ -278,7 +315,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section muted">
+      <section className="section">
         <div className="container grid-2" data-reveal-group>
           <div data-reveal>
             <h2>Was Praxen jetzt prüfen sollten</h2>
@@ -299,7 +336,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section muted">
         <div className="container narrow">
           <h2>Quellen</h2>
           <ul className="list">
