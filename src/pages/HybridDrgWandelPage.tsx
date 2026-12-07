@@ -60,10 +60,24 @@ const priceExamples: PriceExample[] = [
   { label: 'Laparoskopische Cholezystektomie', code: 'H08M', withNight: '3.019,55 €', withoutNight: '1.498,33 €' },
 ]
 
+const costSteps = [
+  'Stückliste je OP-Art: Was liegt tatsächlich auf dem Tisch? Am besten bei fünf bis zehn echten Eingriffen mitschreiben, Verwurf eingeschlossen.',
+  'Preise dazu: Einkaufspreise aus Lieferantenrechnungen oder Warenwirtschaft, plus Aufbereitungskosten je Sieb.',
+  'Ins Verhältnis setzen: Summe gegen die Pauschale. Der Rest muss Personal, Raum und Gewinn tragen.',
+  'Gegenprobe: Das InEK weist für die zugrunde liegende DRG die kalkulierten Sachkosten der Kliniken aus. Daran sieht man, ob man über dem Schnitt liegt.',
+]
+
+const levers = [
+  'Fallmix durchrechnen. Bei manchen Eingriffen bleibt ohne Übernachtung deutlich weniger als zwei Drittel der bisherigen Pauschale. Ob sich das ambulant noch trägt, zeigt nur die eigene Kostenrechnung.',
+  'Übernachtung dort organisieren, wo sie medizinisch passt, etwa über Belegbetten, eine Praxisklinik oder eine Kooperation mit einer Klinik.',
+  'Einkauf bündeln: Rahmenverträge oder Einkaufsgemeinschaften mit anderen Praxen und MVZ, Standard-Sets statt Einzelartikel.',
+  'Ausfälle vermeiden: Mindestbestand und zweiter Lieferant für kritisches Material. Ein abgesagter OP-Tag kostet mehr als jeder Rabatt.',
+  'OP-Saal und Anästhesie mit Nachbarpraxen teilen, um die Fixkosten je Fall zu senken.',
+  'Jetzt Daten zu Kosten und Ergebnissen sammeln. Sie sind die Argumente, wenn über die Regelung ab 2028 verhandelt wird.',
+]
+
 const practiceChecks = [
-  'Jeden Hybrid-DRG-Eingriff mit dem Betrag ohne Übernachtung neu kalkulieren. Sachkosten und Arzneimittel sind weiterhin in der Pauschale enthalten, die Marge wird also bei materialintensiven Eingriffen am schnellsten dünn.',
   'Mit dem Anbieter der Praxissoftware klären, ob der Grouper für 2027 die neuen Kürzel ohne Übernachtung kennt und zertifiziert ist. Ohne Zuordnung zu einer Hybrid-DRG gibt es keine Pauschale.',
-  'Fälle mit Übernachtung gesondert betrachten, etwa in Kooperation mit Belegbetten oder einer Klinik. Nur hier gilt 2027 der höhere Betrag.',
   'OP-Planung für 2028 nicht auf die Hybrid-DRG aufbauen. Danach zählen für Praxen wieder EBM und AOP-Katalog.',
 ]
 
@@ -260,12 +274,24 @@ function HybridDrgWandelPage() {
             Saal steht, das Team ist eingeplant, der Patient kommt ein zweites Mal. Eine Klinik
             fängt das mit Zentrallager und eigener Sterilgutversorgung ab, eine Praxis meist nicht.
           </p>
-          <p>
-            Wer komplexe Eingriffe ambulant anbietet, sollte deshalb den Materialpreis je Eingriff
-            kennen und nicht nur je Artikel, feste OP-Sets für die häufigsten Eingriffe verhandeln
-            und für kritische Artikel einen Mindestbestand und einen zweiten Lieferanten haben. Die
-            Prüfung, ob alles da ist, gehört auf den Vortag und nicht auf den OP-Morgen.
-          </p>
+          <div className="grid-2 marge-grid" data-reveal-group>
+            <div className="card" data-reveal>
+              <h3>Sachkosten je Eingriff ermitteln</h3>
+              <ol className="list">
+                {costSteps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </div>
+            <div className="card" data-reveal>
+              <h3>Stellschrauben für 2027</h3>
+              <ul className="list">
+                {levers.map((lever) => (
+                  <li key={lever}>{lever}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 

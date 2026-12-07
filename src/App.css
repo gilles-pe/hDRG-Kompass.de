@@ -3057,3 +3057,11 @@
 .code-table th:nth-child(n + 3) {
   text-align: right;
 }
+
+.marge-grid {
+  margin-top: 1.5rem;
+}
+
+.marge-grid ol.list {
+  list-style: decimal;
+}
