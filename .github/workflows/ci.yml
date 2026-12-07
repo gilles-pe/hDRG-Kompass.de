@@ -18,5 +18,7 @@ jobs:
           cache: npm
       - name: Install
         run: npm ci
+      - name: Check procedure data
+        run: npm run check:data
       - name: Build
         run: npm run build
