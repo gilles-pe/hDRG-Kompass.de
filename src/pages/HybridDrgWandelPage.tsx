@@ -246,6 +246,31 @@ function HybridDrgWandelPage() {
 
       <section className="section muted">
         <div className="container narrow">
+          <h2>Die Marge entsteht im Einkauf</h2>
+          <p>
+            Ohne Übernachtung sinkt die Pauschale, im Median auf 69 Prozent des bisherigen Betrags.
+            Die Sachkosten bleiben trotzdem drin. Bei Eingriffen mit Implantat, Spezialinstrument
+            oder Einmal-Set wird der Einkaufspreis damit zu der Größe, die über Gewinn oder Verlust
+            entscheidet. Honorar und Personalkosten lassen sich kurzfristig kaum bewegen,
+            Materialpreise schon.
+          </p>
+          <p>
+            Genauso wichtig ist die Verfügbarkeit. Fehlt am OP-Tag ein Set oder ein Implantat in der
+            passenden Größe, wird der Eingriff verschoben oder er dauert länger. Beides kostet: Der
+            Saal steht, das Team ist eingeplant, der Patient kommt ein zweites Mal. Eine Klinik
+            fängt das mit Zentrallager und eigener Sterilgutversorgung ab, eine Praxis meist nicht.
+          </p>
+          <p>
+            Wer komplexe Eingriffe ambulant anbietet, sollte deshalb den Materialpreis je Eingriff
+            kennen und nicht nur je Artikel, feste OP-Sets für die häufigsten Eingriffe verhandeln
+            und für kritische Artikel einen Mindestbestand und einen zweiten Lieferanten haben. Die
+            Prüfung, ob alles da ist, gehört auf den Vortag und nicht auf den OP-Morgen.
+          </p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container narrow">
           <h2>Ab 2028: Kurzzeitfallpauschalen statt Hybrid-DRG</h2>
           <p>
             An die Stelle der Hybrid-DRG treten Kurzzeitfallpauschalen nach § 17b Abs. 2a KHG, in der
@@ -265,7 +290,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section muted">
         <div className="container narrow">
           <h2>Anmerkung: Ein Ende über die Notfallreform</h2>
           <p>
@@ -298,7 +323,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section muted">
+      <section className="section">
         <div className="container">
           <div className="section-header">
             <h2>Zeitplan</h2>
@@ -315,10 +340,10 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section muted">
         <div className="container grid-2" data-reveal-group>
           <div data-reveal>
-            <h2>Was Praxen jetzt prüfen sollten</h2>
+            <h2>Vor dem 1. Januar zu klären</h2>
             <ul className="list">
               {practiceChecks.map((item) => (
                 <li key={item}>{item}</li>
@@ -336,7 +361,7 @@ function HybridDrgWandelPage() {
         </div>
       </section>
 
-      <section className="section muted">
+      <section className="section">
         <div className="container narrow">
           <h2>Quellen</h2>
           <ul className="list">
