@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import AiImageBadge from '../components/AiImageBadge'
 import { getBaseUrl } from '../utils/baseUrl'
 import { useScrollReveal } from '../hooks/useScrollReveal'
-import { SANOOM_URL } from '../utils/sanoom'
 
 const fachbereiche = [
   { id: 'kardiologie', title: 'Kardiologie', subtitle: 'PCI & Schrittmacher' },
@@ -122,13 +121,6 @@ function HomePage() {
               sich als leistungsstarker Versorger klar zu positionieren. Damit dieses Volumen im Alltag
               profitabel umgesetzt wird, braucht das Team gezielte Unterstützung bei Prozessen,
               Materialmanagement und OP-Organisation.
-            </p>
-            <p>
-              Für das Material haben wir Sanoom aufgebaut: Praxisbedarf und Sets für ambulante
-              Eingriffe aus einer Hand.{' '}
-              <a className="text-link" href={SANOOM_URL} target="_blank" rel="noopener">
-                Zu sanoom.de
-              </a>
             </p>
           </div>
           <div className="card" data-reveal>

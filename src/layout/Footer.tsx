@@ -9,8 +9,10 @@ function Footer() {
           <div className="footer-brand">hDRG-Kompass.de</div>
           <p className="footer-note">Neutrale Informationsplattform zu Hybrid-DRG für Praxen.</p>
           <p className="footer-note">
-            Betrieben von der Sanoom GmbH. Material und Sets für ambulante Eingriffe gibt es auf{' '}
-            <a href={SANOOM_URL} target="_blank" rel="noopener">sanoom.de</a>.
+            Betrieben von der Sanoom GmbH:{' '}
+            <a href={SANOOM_URL} target="_blank" rel="noopener">
+              sanoom.de
+            </a>
           </p>
           <div className="footer-cta">
             <p className="footer-cta-title">Es kann so einfach sein</p>
@@ -22,7 +24,6 @@ function Footer() {
         <div className="footer-links">
           <Link to="/impressum">Impressum</Link>
           <Link to="/datenschutz">Datenschutz</Link>
-          <a href={SANOOM_URL} target="_blank" rel="noopener">sanoom.de</a>
         </div>
       </div>
     </footer>

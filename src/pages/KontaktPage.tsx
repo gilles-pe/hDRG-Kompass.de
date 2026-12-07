@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { SANOOM_URL } from '../utils/sanoom'
 
 type ContactFormData = {
   fullName: string
@@ -346,9 +345,6 @@ function KontaktPage() {
           </div>
           <div className="partner-access-link">
             <Link to="/partner-access">Partner Access</Link>
-          </div>
-          <div className="partner-access-link">
-            <a href={SANOOM_URL} target="_blank" rel="noopener">Sanoom: Material für ambulante Eingriffe</a>
           </div>
         </div>
       </section>
