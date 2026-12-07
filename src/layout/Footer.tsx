@@ -17,6 +17,7 @@ function Footer() {
         <div className="footer-links">
           <Link to="/impressum">Impressum</Link>
           <Link to="/datenschutz">Datenschutz</Link>
+          <Link to="/customer-access">Angebot des Betreibers</Link>
         </div>
       </div>
     </footer>

@@ -54,19 +54,23 @@ function Accordion({ items }: AccordionProps) {
             id={item.id}
             className={`accordion-item ${isOpen ? 'is-open' : ''}`}
           >
-            <button
-              className="accordion-header"
-              onClick={() => setOpenIndex(isOpen ? null : index)}
-              type="button"
-              aria-expanded={isOpen}
-              aria-controls={`${item.id ?? item.title}-panel`}
-            >
-              <div>
-                <div className="accordion-title">{item.title}</div>
-                {item.subtitle ? <div className="accordion-subtitle">{item.subtitle}</div> : null}
-              </div>
-              <span className="accordion-icon">{isOpen ? '–' : '+'}</span>
-            </button>
+            <h2 className="accordion-heading">
+              <button
+                className="accordion-header"
+                onClick={() => setOpenIndex(isOpen ? null : index)}
+                type="button"
+                aria-expanded={isOpen}
+                aria-controls={`${item.id ?? item.title}-panel`}
+              >
+                <span>
+                  <span className="accordion-title">{item.title}</span>
+                  {item.subtitle ? <span className="accordion-subtitle">{item.subtitle}</span> : null}
+                </span>
+                <span className="accordion-icon" aria-hidden="true">
+                  {isOpen ? '–' : '+'}
+                </span>
+              </button>
+            </h2>
             <div
               className="accordion-panel"
               id={`${item.id ?? item.title}-panel`}

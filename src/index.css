@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
 :root {
   color-scheme: light;
   font-family: 'Inter', system-ui, sans-serif;
@@ -11,6 +9,9 @@
   --primary-hover: #0a2044;
   --secondary: #22b8b0;
   --secondary-hover: #1aa39c;
+  /* Text- und Flächenfarbe mit weißer Schrift: 4,8:1 auf Weiß (WCAG AA). */
+  --secondary-strong: #0f7f7a;
+  --secondary-strong-hover: #0b6a66;
   --accent: #4a8ff0;
   --ice: #eaf5fb;
   --text: #0e2a57;
